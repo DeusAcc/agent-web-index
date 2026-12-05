@@ -1,100 +1,100 @@
 {
- "n": 53443,
- "measured": 92870,
- "failed": 22929,
+ "n": 53448,
+ "measured": 92872,
+ "failed": 22926,
  "infra": 16029,
- "updatedAt": "2026-12-04T06:30:15.897Z",
+ "updatedAt": "2026-12-05T06:30:15.917Z",
  "meanScore": 73,
  "medianScore": 75,
  "grades": {
-  "C": 13544,
-  "A": 12488,
-  "D": 10347,
-  "A+": 4014,
-  "B": 10605,
-  "F": 2445
+  "C": 13545,
+  "A": 12493,
+  "D": 10348,
+  "A+": 4015,
+  "B": 10603,
+  "F": 2444
  },
- "anyBlocked": 14096,
- "anyBlockedPct": 0.2637576483356099,
- "allOpen": 39347,
- "allOpenPct": 0.7362423516643901,
- "needsJs": 4516,
- "withLd": 25478,
- "withLlms": 12384,
- "withSignal": 881,
+ "anyBlocked": 14095,
+ "anyBlockedPct": 0.2637142643316869,
+ "allOpen": 39353,
+ "allOpenPct": 0.7362857356683131,
+ "needsJs": 4517,
+ "withLd": 25484,
+ "withLlms": 12385,
+ "withSignal": 880,
  "medianTokens": 1322,
  "perBot": [
   {
    "id": "claudebot",
-   "n": 53443,
-   "served": 44878,
-   "robotsBlocked": 2319,
+   "n": 53448,
+   "served": 44884,
+   "robotsBlocked": 2317,
    "edgeBlocked": 7556
   },
   {
    "id": "gptbot",
-   "n": 53443,
-   "served": 45135,
-   "robotsBlocked": 2923,
-   "edgeBlocked": 7178
+   "n": 53448,
+   "served": 45140,
+   "robotsBlocked": 2921,
+   "edgeBlocked": 7179
   },
   {
    "id": "oai-searchbot",
-   "n": 53443,
-   "served": 48188,
-   "robotsBlocked": 812,
+   "n": 53448,
+   "served": 48194,
+   "robotsBlocked": 810,
    "edgeBlocked": 4958
   },
   {
    "id": "perplexitybot",
-   "n": 53443,
-   "served": 47987,
-   "robotsBlocked": 1235,
-   "edgeBlocked": 5034
+   "n": 53448,
+   "served": 47992,
+   "robotsBlocked": 1233,
+   "edgeBlocked": 5035
   },
   {
    "id": "google-extended",
-   "n": 53443,
+   "n": 53448,
    "robotsOnly": true,
-   "robotsBlocked": 1987,
-   "allowed": 51456,
+   "robotsBlocked": 1985,
+   "allowed": 51463,
    "served": null,
    "edgeBlocked": null
   },
   {
    "id": "meta-externalagent",
-   "n": 44702,
-   "served": 39722,
-   "robotsBlocked": 1429,
-   "edgeBlocked": 4556
+   "n": 44707,
+   "served": 39726,
+   "robotsBlocked": 1427,
+   "edgeBlocked": 4557
   },
   {
    "id": "amazonbot",
-   "n": 44702,
-   "served": 38089,
-   "robotsBlocked": 1535,
-   "edgeBlocked": 5943
+   "n": 44707,
+   "served": 38095,
+   "robotsBlocked": 1533,
+   "edgeBlocked": 5942
   },
   {
    "id": "bytespider",
-   "n": 27993,
-   "served": 23654,
-   "robotsBlocked": 967,
-   "edgeBlocked": 3811
+   "n": 27998,
+   "served": 23656,
+   "robotsBlocked": 965,
+   "edgeBlocked": 3815
   },
   {
    "id": "applebot",
-   "n": 27993,
-   "served": 26597,
+   "n": 27998,
+   "served": 26603,
    "robotsBlocked": 113,
-   "edgeBlocked": 1365
+   "edgeBlocked": 1364
   },
   {
    "id": "applebot-extended",
-   "n": 27993,
+   "n": 27998,
    "robotsOnly": true,
-   "robotsBlocked": 672,
-   "allowed": 27321,
+   "robotsBlocked": 670,
+   "allowed": 27328,
    "served": null,
    "edgeBlocked": null
   }
@@ -102,146 +102,146 @@
  "perEdge": [
   {
    "id": "Akamai",
-   "n": 840,
-   "allowedPairs": 4714,
-   "blockedPairs": 1820,
+   "n": 838,
+   "allowedPairs": 4703,
+   "blockedPairs": 1812,
    "perCrawler": [
     {
      "id": "claudebot",
-     "allowed": 738,
-     "blocked": 285,
-     "pct": 0.3861788617886179,
-     "vsControl": 3.012570052884995
+     "allowed": 737,
+     "blocked": 284,
+     "pct": 0.3853459972862958,
+     "vsControl": 3.0074758598885536
     },
     {
      "id": "gptbot",
-     "allowed": 696,
-     "blocked": 271,
-     "pct": 0.38936781609195403,
-     "vsControl": 3.3339454934922816
+     "allowed": 695,
+     "blocked": 270,
+     "pct": 0.38848920863309355,
+     "vsControl": 3.3257507354440334
     },
     {
      "id": "oai-searchbot",
-     "allowed": 806,
-     "blocked": 294,
-     "pct": 0.36476426799007444,
-     "vsControl": 4.318338269430881
+     "allowed": 804,
+     "blocked": 293,
+     "pct": 0.3644278606965174,
+     "vsControl": 4.31631493072273
     },
     {
      "id": "perplexitybot",
-     "allowed": 761,
-     "blocked": 293,
-     "pct": 0.38501971090670173,
-     "vsControl": 5.0294640679219755
+     "allowed": 759,
+     "blocked": 292,
+     "pct": 0.3847167325428195,
+     "vsControl": 5.017794434908588
     },
     {
      "id": "meta-externalagent",
-     "allowed": 602,
-     "blocked": 230,
-     "pct": 0.38205980066445183,
-     "vsControl": 3.100726545168926
+     "allowed": 601,
+     "blocked": 229,
+     "pct": 0.3810316139767055,
+     "vsControl": 3.086811489483
     },
     {
      "id": "amazonbot",
-     "allowed": 564,
-     "blocked": 223,
-     "pct": 0.3953900709219858,
-     "vsControl": 2.791459419063315
+     "allowed": 563,
+     "blocked": 222,
+     "pct": 0.39431616341030196,
+     "vsControl": 2.783586138216518
     },
     {
      "id": "bytespider",
-     "allowed": 255,
-     "blocked": 115,
-     "pct": 0.45098039215686275,
-     "vsControl": 1.5672576097864002
+     "allowed": 254,
+     "blocked": 114,
+     "pct": 0.44881889763779526,
+     "vsControl": 1.5568746214415505
     },
     {
      "id": "applebot",
-     "allowed": 292,
-     "blocked": 109,
-     "pct": 0.3732876712328767,
-     "vsControl": 4.779798456935915
+     "allowed": 290,
+     "blocked": 108,
+     "pct": 0.3724137931034483,
+     "vsControl": 4.787717380502832
     }
    ],
-   "pct": 0.38608400509121765,
+   "pct": 0.3852859876674463,
    "spread": {
     "topId": "bytespider",
-    "topPct": 0.45098039215686275,
+    "topPct": 0.44881889763779526,
     "bottomId": "oai-searchbot",
-    "bottomPct": 0.36476426799007444,
-    "ratio": 1.236361211151127
+    "bottomPct": 0.3644278606965174,
+    "ratio": 1.2315713095590013
    }
   },
   {
    "id": "Google",
-   "n": 831,
-   "allowedPairs": 5288,
+   "n": 832,
+   "allowedPairs": 5296,
    "blockedPairs": 1687,
    "perCrawler": [
     {
      "id": "claudebot",
-     "allowed": 800,
+     "allowed": 801,
      "blocked": 292,
-     "pct": 0.365,
-     "vsControl": 2.847354368932039
+     "pct": 0.3645443196004994,
+     "vsControl": 2.8451268438723436
     },
     {
      "id": "gptbot",
-     "allowed": 789,
+     "allowed": 790,
      "blocked": 289,
-     "pct": 0.36628643852978454,
-     "vsControl": 3.1363121721783918
+     "pct": 0.3658227848101266,
+     "vsControl": 3.131709629477784
     },
     {
      "id": "oai-searchbot",
-     "allowed": 817,
+     "allowed": 818,
      "blocked": 285,
-     "pct": 0.3488372093023256,
-     "vsControl": 4.129782445611403
+     "pct": 0.3484107579462103,
+     "vsControl": 4.126606987932803
     },
     {
      "id": "perplexitybot",
-     "allowed": 811,
+     "allowed": 812,
      "blocked": 275,
-     "pct": 0.33908754623921084,
-     "vsControl": 4.429457976771488
+     "pct": 0.33866995073891626,
+     "vsControl": 4.417214148332778
     },
     {
      "id": "meta-externalagent",
-     "allowed": 628,
+     "allowed": 629,
      "blocked": 262,
-     "pct": 0.4171974522292994,
-     "vsControl": 3.3858972141389065
+     "pct": 0.4165341812400636,
+     "vsControl": 3.374424717663527
     },
     {
      "id": "amazonbot",
-     "allowed": 649,
+     "allowed": 650,
      "blocked": 258,
-     "pct": 0.3975346687211094,
-     "vsControl": 2.8066003094567087
+     "pct": 0.39692307692307693,
+     "vsControl": 2.8019890569681363
     },
     {
      "id": "bytespider",
-     "allowed": 388,
+     "allowed": 389,
      "blocked": 18,
-     "pct": 0.04639175257731959,
-     "vsControl": 0.16122170392020568
+     "pct": 0.04627249357326478,
+     "vsControl": 0.16051122467033713
     },
     {
      "id": "applebot",
-     "allowed": 406,
+     "allowed": 407,
      "blocked": 8,
-     "pct": 0.019704433497536946,
-     "vsControl": 0.2523073438650133
+     "pct": 0.019656019656019656,
+     "vsControl": 0.25269597603891547
     }
    ],
-   "pct": 0.31902420574886536,
+   "pct": 0.31854229607250756,
    "spread": {
     "topId": "meta-externalagent",
-    "topPct": 0.4171974522292994,
+    "topPct": 0.4165341812400636,
     "bottomId": "applebot",
-    "bottomPct": 0.019704433497536946,
-    "ratio": 21.172770700636942
+    "bottomPct": 0.019656019656019656,
+    "ratio": 21.191176470588236
    }
   },
   {
@@ -255,42 +255,42 @@
      "allowed": 92,
      "blocked": 36,
      "pct": 0.391304347826087,
-     "vsControl": 3.05255382017729
+     "vsControl": 3.0539784719290837
     },
     {
      "id": "gptbot",
      "allowed": 91,
      "blocked": 33,
      "pct": 0.3626373626373626,
-     "vsControl": 3.105067113844967
+     "vsControl": 3.1044400943186368
     },
     {
      "id": "oai-searchbot",
      "allowed": 92,
      "blocked": 32,
      "pct": 0.34782608695652173,
-     "vsControl": 4.11781206171108
+     "vsControl": 4.119682094436652
     },
     {
      "id": "perplexitybot",
      "allowed": 92,
      "blocked": 5,
      "pct": 0.05434782608695652,
-     "vsControl": 0.7099388180161417
+     "vsControl": 0.708849385068422
     },
     {
      "id": "meta-externalagent",
      "allowed": 79,
      "blocked": 13,
      "pct": 0.16455696202531644,
-     "vsControl": 1.3355138108140898
+     "vsControl": 1.333108074032982
     },
     {
      "id": "amazonbot",
      "allowed": 79,
      "blocked": 11,
      "pct": 0.13924050632911392,
-     "vsControl": 0.9830399180262704
+     "vsControl": 0.9829369913316737
     },
     {
      "id": "bytespider",
@@ -304,7 +304,7 @@
      "allowed": 50,
      "blocked": 3,
      "pct": 0.06,
-     "vsControl": 0.7682758620689655
+     "vsControl": 0.7713544668587895
     }
    ],
    "pct": 0.2644230769230769,
@@ -320,257 +320,185 @@
    "id": "AWS CloudFront",
    "n": 3303,
    "allowedPairs": 18469,
-   "blockedPairs": 3032,
+   "blockedPairs": 3027,
    "perCrawler": [
     {
      "id": "claudebot",
      "allowed": 3004,
-     "blocked": 493,
-     "pct": 0.16411451398135818,
-     "vsControl": 1.2802525435341874
+     "blocked": 492,
+     "pct": 0.16378162450066577,
+     "vsControl": 1.278251974713327
     },
     {
      "id": "gptbot",
      "allowed": 2911,
      "blocked": 529,
      "pct": 0.18172449330127105,
-     "vsControl": 1.5560083048976492
+     "vsControl": 1.5556940934637151
     },
     {
      "id": "oai-searchbot",
      "allowed": 3201,
      "blocked": 481,
      "pct": 0.15026554201811934,
-     "vsControl": 1.7789501264725742
+     "vsControl": 1.779758005730736
     },
     {
      "id": "perplexitybot",
      "allowed": 3108,
-     "blocked": 454,
-     "pct": 0.14607464607464607,
-     "vsControl": 1.9081547330050324
+     "blocked": 453,
+     "pct": 0.14575289575289574,
+     "vsControl": 1.901030049685428
     },
     {
      "id": "meta-externalagent",
      "allowed": 2287,
-     "blocked": 387,
-     "pct": 0.16921731526016615,
-     "vsControl": 1.3733363740882973
+     "blocked": 386,
+     "pct": 0.16878006121556624,
+     "vsControl": 1.367320225002918
     },
     {
      "id": "amazonbot",
      "allowed": 2303,
-     "blocked": 395,
-     "pct": 0.1715154146765089,
-     "vsControl": 1.2109012214111938
+     "blocked": 394,
+     "pct": 0.17108119843682154,
+     "vsControl": 1.2077091853388733
     },
     {
      "id": "bytespider",
      "allowed": 783,
-     "blocked": 179,
-     "pct": 0.22860791826309068,
-     "vsControl": 0.7944635859703508
+     "blocked": 178,
+     "pct": 0.227330779054917,
+     "vsControl": 0.788570896737866
     },
     {
      "id": "applebot",
      "allowed": 872,
      "blocked": 114,
      "pct": 0.13073394495412843,
-     "vsControl": 1.6739955710218284
+     "vsControl": 1.680703540173968
     }
    ],
-   "pct": 0.16416698251123504,
+   "pct": 0.16389625859548432,
    "spread": {
     "topId": "bytespider",
-    "topPct": 0.22860791826309068,
+    "topPct": 0.227330779054917,
     "bottomId": "applebot",
     "bottomPct": 0.13073394495412843,
-    "ratio": 1.7486500414510096
+    "ratio": 1.7388810468060318
    }
   },
   {
    "id": "no known edge",
-   "n": 13506,
-   "allowedPairs": 80850,
-   "blockedPairs": 9511,
+   "n": 13511,
+   "allowedPairs": 80897,
+   "blockedPairs": 9521,
    "perCrawler": [
     {
      "id": "claudebot",
-     "allowed": 12856,
+     "allowed": 12862,
      "blocked": 1648,
-     "pct": 0.1281891723708774
+     "pct": 0.12812937334784638
     },
     {
      "id": "gptbot",
-     "allowed": 12681,
-     "blocked": 1481,
-     "pct": 0.1167888967747023
+     "allowed": 12687,
+     "blocked": 1482,
+     "pct": 0.11681248522109246
     },
     {
      "id": "oai-searchbot",
-     "allowed": 13212,
+     "allowed": 13218,
      "blocked": 1116,
-     "pct": 0.08446866485013624
+     "pct": 0.08443032228778938
     },
     {
      "id": "perplexitybot",
-     "allowed": 13089,
-     "blocked": 1002,
-     "pct": 0.07655283062113225
+     "allowed": 13095,
+     "blocked": 1004,
+     "pct": 0.0766704849179076
     },
     {
      "id": "meta-externalagent",
-     "allowed": 10161,
-     "blocked": 1252,
-     "pct": 0.12321621887609487
+     "allowed": 10167,
+     "blocked": 1255,
+     "pct": 0.12343857578440051
     },
     {
      "id": "amazonbot",
-     "allowed": 10117,
-     "blocked": 1433,
-     "pct": 0.14164277948008303
+     "allowed": 10123,
+     "blocked": 1434,
+     "pct": 0.1416576113800257
     },
     {
      "id": "bytespider",
-     "allowed": 4278,
-     "blocked": 1231,
-     "pct": 0.28775128564749886
+     "allowed": 4284,
+     "blocked": 1235,
+     "pct": 0.28828197945845
     },
     {
      "id": "applebot",
-     "allowed": 4456,
-     "blocked": 348,
-     "pct": 0.07809694793536805
+     "allowed": 4461,
+     "blocked": 347,
+     "pct": 0.07778524994395876
     }
    ],
-   "pct": 0.11763760049474335,
+   "pct": 0.11769286870959368,
    "spread": {
     "topId": "bytespider",
-    "topPct": 0.28775128564749886,
+    "topPct": 0.28828197945845,
     "bottomId": "perplexitybot",
-    "bottomPct": 0.07655283062113225,
-    "ratio": 3.758858860119873
-   }
-  },
-  {
-   "id": "DDoS-Guard",
-   "n": 328,
-   "allowedPairs": 1921,
-   "blockedPairs": 210,
-   "perCrawler": [
-    {
-     "id": "claudebot",
-     "allowed": 324,
-     "blocked": 39,
-     "pct": 0.12037037037037036,
-     "vsControl": 0.9390057533261417
-    },
-    {
-     "id": "gptbot",
-     "allowed": 312,
-     "blocked": 40,
-     "pct": 0.1282051282051282,
-     "vsControl": 1.0977509998441801
-    },
-    {
-     "id": "oai-searchbot",
-     "allowed": 325,
-     "blocked": 32,
-     "pct": 0.09846153846153846,
-     "vsControl": 1.1656575682382133
-    },
-    {
-     "id": "perplexitybot",
-     "allowed": 325,
-     "blocked": 25,
-     "pct": 0.07692307692307693,
-     "vsControl": 1.0048364808843853
-    },
-    {
-     "id": "meta-externalagent",
-     "allowed": 243,
-     "blocked": 30,
-     "pct": 0.12345679012345678,
-     "vsControl": 1.0019524316648918
-    },
-    {
-     "id": "amazonbot",
-     "allowed": 242,
-     "blocked": 32,
-     "pct": 0.1322314049586777,
-     "vsControl": 0.9335555645268264
-    },
-    {
-     "id": "bytespider",
-     "allowed": 75,
-     "blocked": 9,
-     "pct": 0.12,
-     "vsControl": 0.41702680747359866
-    },
-    {
-     "id": "applebot",
-     "allowed": 75,
-     "blocked": 3,
-     "pct": 0.04,
-     "vsControl": 0.512183908045977
-    }
-   ],
-   "pct": 0.10931806350858927,
-   "spread": {
-    "topId": "amazonbot",
-    "topPct": 0.1322314049586777,
-    "bottomId": "applebot",
-    "bottomPct": 0.04,
-    "ratio": 3.3057851239669422
+    "bottomPct": 0.0766704849179076,
+    "ratio": 3.7600124711239076
    }
   },
   {
    "id": "Azure Front Door",
    "n": 323,
    "allowedPairs": 1700,
-   "blockedPairs": 184,
+   "blockedPairs": 186,
    "perCrawler": [
     {
      "id": "claudebot",
      "allowed": 287,
-     "blocked": 30,
-     "pct": 0.10452961672473868,
-     "vsControl": 0.815432495517743
+     "blocked": 31,
+     "pct": 0.10801393728222997,
+     "vsControl": 0.8430068333276952
     },
     {
      "id": "gptbot",
      "allowed": 285,
      "blocked": 27,
      "pct": 0.09473684210526316,
-     "vsControl": 0.8111802125164363
+     "vsControl": 0.8110164074152995
     },
     {
      "id": "oai-searchbot",
      "allowed": 299,
      "blocked": 28,
      "pct": 0.09364548494983277,
-     "vsControl": 1.1086417089222138
+     "vsControl": 1.1091451792714064
     },
     {
      "id": "perplexitybot",
      "allowed": 297,
-     "blocked": 25,
-     "pct": 0.08417508417508418,
-     "vsControl": 1.0995685396883004
+     "blocked": 26,
+     "pct": 0.08754208754208755,
+     "vsControl": 1.141796450561391
     },
     {
      "id": "meta-externalagent",
      "allowed": 216,
      "blocked": 24,
      "pct": 0.1111111111111111,
-     "vsControl": 0.9017571884984026
+     "vsControl": 0.9001328021248339
     },
     {
      "id": "amazonbot",
      "allowed": 219,
      "blocked": 11,
      "pct": 0.0502283105022831,
-     "vsControl": 0.3546125731692939
+     "vsControl": 0.354575444361654
     },
     {
      "id": "bytespider",
@@ -584,16 +512,88 @@
      "allowed": 50,
      "blocked": 25,
      "pct": 0.5,
-     "vsControl": 6.402298850574712
+     "vsControl": 6.427953890489913
     }
    ],
-   "pct": 0.10823529411764705,
+   "pct": 0.10941176470588235,
    "spread": {
     "topId": "applebot",
     "topPct": 0.5,
     "bottomId": "amazonbot",
     "bottomPct": 0.0502283105022831,
     "ratio": 9.954545454545455
+   }
+  },
+  {
+   "id": "DDoS-Guard",
+   "n": 328,
+   "allowedPairs": 1921,
+   "blockedPairs": 210,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 324,
+     "blocked": 39,
+     "pct": 0.12037037037037036,
+     "vsControl": 0.9394439949658395
+    },
+    {
+     "id": "gptbot",
+     "allowed": 312,
+     "blocked": 40,
+     "pct": 0.1282051282051282,
+     "vsControl": 1.0975293262742654
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 325,
+     "blocked": 32,
+     "pct": 0.09846153846153846,
+     "vsControl": 1.1661869313482216
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 325,
+     "blocked": 25,
+     "pct": 0.07692307692307693,
+     "vsControl": 1.0032945142506897
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 243,
+     "blocked": 30,
+     "pct": 0.12345679012345678,
+     "vsControl": 1.0001475579164822
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 242,
+     "blocked": 32,
+     "pct": 0.1322314049586777,
+     "vsControl": 0.9334578189656165
+    },
+    {
+     "id": "bytespider",
+     "allowed": 75,
+     "blocked": 9,
+     "pct": 0.12,
+     "vsControl": 0.4162591093117409
+    },
+    {
+     "id": "applebot",
+     "allowed": 75,
+     "blocked": 3,
+     "pct": 0.04,
+     "vsControl": 0.5142363112391931
+    }
+   ],
+   "pct": 0.10931806350858927,
+   "spread": {
+    "topId": "amazonbot",
+    "topPct": 0.1322314049586777,
+    "bottomId": "applebot",
+    "bottomPct": 0.04,
+    "ratio": 3.3057851239669422
    }
   },
   {
@@ -607,56 +607,56 @@
      "allowed": 29478,
      "blocked": 4350,
      "pct": 0.14756767759006717,
-     "vsControl": 1.1511711547924173
+     "vsControl": 1.1517084157545168
     },
     {
      "id": "gptbot",
      "allowed": 29257,
      "blocked": 4123,
      "pct": 0.14092353966572102,
-     "vsControl": 1.2066518612430845
+     "vsControl": 1.2064081968549276
     },
     {
      "id": "oai-searchbot",
      "allowed": 30206,
      "blocked": 2449,
      "pct": 0.0810766072965636,
-     "vsControl": 0.9598424154141562
+     "vsControl": 0.9602783111523098
     },
     {
      "id": "perplexitybot",
      "allowed": 30108,
      "blocked": 2726,
      "pct": 0.09054072007439883,
-     "vsControl": 1.1827220409718626
+     "vsControl": 1.180907100970371
     },
     {
      "id": "meta-externalagent",
      "allowed": 26607,
      "blocked": 2170,
      "pct": 0.081557484872402,
-     "vsControl": 0.661905434335844
+     "vsControl": 0.6607131065320407
     },
     {
      "id": "amazonbot",
      "allowed": 26525,
      "blocked": 3400,
      "pct": 0.1281809613572102,
-     "vsControl": 0.9049593761695014
+     "vsControl": 0.904864624699469
     },
     {
      "id": "bytespider",
      "allowed": 20140,
      "blocked": 2080,
      "pct": 0.10327706057596822,
-     "vsControl": 0.35891085714377907
+     "vsControl": 0.35825014373072706
     },
     {
      "id": "applebot",
      "allowed": 20575,
      "blocked": 700,
      "pct": 0.03402187120291616,
-     "vsControl": 0.43563637379366205
+     "vsControl": 0.4373820387210633
     }
    ],
    "pct": 0.10332744626484293,
@@ -671,67 +671,67 @@
   {
    "id": "Fastly",
    "n": 1623,
-   "allowedPairs": 8840,
-   "blockedPairs": 885,
+   "allowedPairs": 8842,
+   "blockedPairs": 884,
    "perCrawler": [
     {
      "id": "claudebot",
      "allowed": 1401,
      "blocked": 216,
      "pct": 0.15417558886509636,
-     "vsControl": 1.2027192781854847
+     "vsControl": 1.2032805970769838
     },
     {
      "id": "gptbot",
      "allowed": 1394,
      "blocked": 207,
      "pct": 0.148493543758967,
-     "vsControl": 1.27146970182813
+     "vsControl": 1.2712129484952863
     },
     {
      "id": "oai-searchbot",
-     "allowed": 1477,
+     "allowed": 1478,
      "blocked": 96,
-     "pct": 0.06499661475964794,
-     "vsControl": 0.7694760521545417
+     "pct": 0.06495263870094722,
+     "vsControl": 0.7693046400977781
     },
     {
      "id": "perplexitybot",
-     "allowed": 1443,
+     "allowed": 1444,
      "blocked": 90,
-     "pct": 0.062370062370062374,
-     "vsControl": 0.8147322817981502
+     "pct": 0.062326869806094184,
+     "vsControl": 0.8129186853693261
     },
     {
      "id": "meta-externalagent",
      "allowed": 1044,
-     "blocked": 101,
-     "pct": 0.09674329501915709,
-     "vsControl": 0.7851506555029195
+     "blocked": 100,
+     "pct": 0.09578544061302682,
+     "vsControl": 0.7759765535558915
     },
     {
      "id": "amazonbot",
      "allowed": 1063,
-     "blocked": 87,
-     "pct": 0.08184383819379115,
-     "vsControl": 0.5778186399208549
+     "blocked": 86,
+     "pct": 0.08090310442144873,
+     "vsControl": 0.5711172427184975
     },
     {
      "id": "bytespider",
      "allowed": 474,
-     "blocked": 60,
-     "pct": 0.12658227848101267,
-     "vsControl": 0.439901695647256
+     "blocked": 61,
+     "pct": 0.12869198312236288,
+     "vsControl": 0.4464100855839697
     },
     {
      "id": "applebot",
      "allowed": 544,
      "blocked": 28,
      "pct": 0.051470588235294115,
-     "vsControl": 0.6590601757944556
+     "vsControl": 0.6617011357857263
     }
    ],
-   "pct": 0.1001131221719457,
+   "pct": 0.09997738068310337,
    "spread": {
     "topId": "claudebot",
     "topPct": 0.15417558886509636,
@@ -742,74 +742,74 @@
   },
   {
    "id": "Qrator",
-   "n": 188,
-   "allowedPairs": 1102,
-   "blockedPairs": 92,
+   "n": 189,
+   "allowedPairs": 1110,
+   "blockedPairs": 100,
    "perCrawler": [
     {
      "id": "claudebot",
-     "allowed": 185,
-     "blocked": 12,
-     "pct": 0.06486486486486487,
-     "vsControl": 0.5060089215429022
+     "allowed": 186,
+     "blocked": 13,
+     "pct": 0.06989247311827956,
+     "vsControl": 0.5454836099801649
     },
     {
      "id": "gptbot",
-     "allowed": 180,
-     "blocked": 22,
-     "pct": 0.12222222222222222,
-     "vsControl": 1.0465226198514517
+     "allowed": 181,
+     "blocked": 23,
+     "pct": 0.1270718232044199,
+     "vsControl": 1.0878274095779186
     },
     {
      "id": "oai-searchbot",
-     "allowed": 187,
-     "blocked": 16,
-     "pct": 0.0855614973262032,
-     "vsControl": 1.0129377264102122
+     "allowed": 188,
+     "blocked": 17,
+     "pct": 0.09042553191489362,
+     "vsControl": 1.0710077785403798
     },
     {
      "id": "perplexitybot",
-     "allowed": 187,
-     "blocked": 8,
-     "pct": 0.0427807486631016,
-     "vsControl": 0.5588395401709949
+     "allowed": 188,
+     "blocked": 9,
+     "pct": 0.047872340425531915,
+     "vsControl": 0.62439073493261
     },
     {
      "id": "meta-externalagent",
-     "allowed": 128,
-     "blocked": 13,
-     "pct": 0.1015625,
-     "vsControl": 0.8242624301118211
+     "allowed": 129,
+     "blocked": 14,
+     "pct": 0.10852713178294573,
+     "vsControl": 0.8791994811451866
     },
     {
      "id": "amazonbot",
-     "allowed": 127,
-     "blocked": 9,
-     "pct": 0.07086614173228346,
-     "vsControl": 0.5003159496898198
+     "allowed": 128,
+     "blocked": 10,
+     "pct": 0.078125,
+     "vsControl": 0.551505840306834
     },
     {
      "id": "bytespider",
-     "allowed": 54,
-     "blocked": 7,
-     "pct": 0.12962962962962962,
-     "vsControl": 0.45049192165357876
+     "allowed": 55,
+     "blocked": 8,
+     "pct": 0.14545454545454545,
+     "vsControl": 0.5045564961354435
     },
     {
      "id": "applebot",
-     "allowed": 54,
-     "blocked": 5,
-     "pct": 0.09259259259259259,
-     "vsControl": 1.1856108982545763
+     "allowed": 55,
+     "blocked": 6,
+     "pct": 0.10909090909090909,
+     "vsControl": 1.402462667015981
     }
    ],
-   "pct": 0.08348457350272233,
+   "pct": 0.09009009009009009,
    "spread": {
     "topId": "bytespider",
-    "topPct": 0.12962962962962962,
+    "topPct": 0.14545454545454545,
     "bottomId": "perplexitybot",
-    "bottomPct": 0.0427807486631016,
-    "ratio": 3.0300925925925926
+    "bottomPct": 0.047872340425531915,
+    "ratio": 3.0383838383838384
    }
   },
   {
@@ -823,42 +823,42 @@
      "allowed": 121,
      "blocked": 7,
      "pct": 0.05785123966942149,
-     "vsControl": 0.4512958356735939
+     "vsControl": 0.4515064591189922
     },
     {
      "id": "gptbot",
      "allowed": 119,
      "blocked": 9,
      "pct": 0.07563025210084033,
-     "vsControl": 0.6475808419248861
+     "vsControl": 0.6474500731466676
     },
     {
      "id": "oai-searchbot",
      "allowed": 125,
      "blocked": 10,
      "pct": 0.08,
-     "vsControl": 0.9470967741935484
+     "vsControl": 0.9475268817204301
     },
     {
      "id": "perplexitybot",
      "allowed": 125,
      "blocked": 10,
      "pct": 0.08,
-     "vsControl": 1.0450299401197605
+     "vsControl": 1.0434262948207171
     },
     {
      "id": "meta-externalagent",
      "allowed": 94,
      "blocked": 8,
      "pct": 0.0851063829787234,
-     "vsControl": 0.6907076337434573
+     "vsControl": 0.6894634229041281
     },
     {
      "id": "amazonbot",
      "allowed": 96,
      "blocked": 9,
      "pct": 0.09375,
-     "vsControl": 0.6618763084438242
+     "vsControl": 0.6618070083682008
     },
     {
      "id": "bytespider",
@@ -895,56 +895,56 @@
      "allowed": 382,
      "blocked": 36,
      "pct": 0.09424083769633508,
-     "vsControl": 0.7351700299903422
+     "vsControl": 0.7355131398363238
     },
     {
      "id": "gptbot",
      "allowed": 362,
      "blocked": 37,
      "pct": 0.10220994475138122,
-     "vsControl": 0.8751683385498078
+     "vsControl": 0.874991612051804
     },
     {
      "id": "oai-searchbot",
      "allowed": 408,
      "blocked": 21,
      "pct": 0.051470588235294115,
-     "vsControl": 0.6093453510436433
+     "vsControl": 0.6096220746363061
     },
     {
      "id": "perplexitybot",
      "allowed": 391,
      "blocked": 22,
      "pct": 0.056265984654731455,
-     "vsControl": 0.7349954821814172
+     "vsControl": 0.7338675986590721
     },
     {
      "id": "meta-externalagent",
      "allowed": 289,
      "blocked": 25,
      "pct": 0.08650519031141868,
-     "vsControl": 0.7020600948516975
+     "vsControl": 0.700795434180234
     },
     {
      "id": "amazonbot",
      "allowed": 288,
      "blocked": 28,
      "pct": 0.09722222222222222,
-     "vsControl": 0.6863902457935954
+     "vsControl": 0.6863183790485046
     },
     {
      "id": "bytespider",
      "allowed": 93,
      "blocked": 14,
      "pct": 0.15053763440860216,
-     "vsControl": 0.5231519090170593
+     "vsControl": 0.5221888468068435
     },
     {
      "id": "applebot",
      "allowed": 105,
      "blocked": 5,
      "pct": 0.047619047619047616,
-     "vsControl": 0.6097427476737821
+     "vsControl": 0.6121860848085631
     }
    ],
    "pct": 0.0811044003451251,
@@ -960,49 +960,49 @@
    "id": "Alibaba",
    "n": 97,
    "allowedPairs": 563,
-   "blockedPairs": 37,
+   "blockedPairs": 36,
    "perCrawler": [
     {
      "id": "claudebot",
      "allowed": 97,
      "blocked": 4,
      "pct": 0.041237113402061855,
-     "vsControl": 0.3216895205685117
+     "vsControl": 0.3218396556901211
     },
     {
      "id": "gptbot",
      "allowed": 96,
      "blocked": 6,
      "pct": 0.0625,
-     "vsControl": 0.5351536124240378
+     "vsControl": 0.5350455465587044
     },
     {
      "id": "oai-searchbot",
      "allowed": 97,
      "blocked": 4,
      "pct": 0.041237113402061855,
-     "vsControl": 0.48819421350182907
+     "vsControl": 0.48841591841259285
     },
     {
      "id": "perplexitybot",
      "allowed": 97,
-     "blocked": 5,
-     "pct": 0.05154639175257732,
-     "vsControl": 0.6733440335823199
+     "blocked": 4,
+     "pct": 0.041237113402061855,
+     "vsControl": 0.5378486055776892
     },
     {
      "id": "meta-externalagent",
      "allowed": 69,
      "blocked": 4,
      "pct": 0.057971014492753624,
-     "vsControl": 0.4704820113904709
+     "vsControl": 0.46963450545643515
     },
     {
      "id": "amazonbot",
      "allowed": 69,
      "blocked": 5,
      "pct": 0.07246376811594203,
-     "vsControl": 0.511595214256096
+     "vsControl": 0.5115416489802518
     },
     {
      "id": "bytespider",
@@ -1019,11 +1019,11 @@
      "vsControl": null
     }
    ],
-   "pct": 0.06571936056838366,
+   "pct": 0.06394316163410302,
    "spread": {
     "topId": "amazonbot",
     "topPct": 0.07246376811594203,
-    "bottomId": "oai-searchbot",
+    "bottomId": "perplexitybot",
     "bottomPct": 0.041237113402061855,
     "ratio": 1.7572463768115942
    }
@@ -1039,56 +1039,56 @@
      "allowed": 651,
      "blocked": 38,
      "pct": 0.05837173579109063,
-     "vsControl": 0.4553562107586536
+     "vsControl": 0.45556872921420366
     },
     {
      "id": "gptbot",
      "allowed": 644,
      "blocked": 39,
      "pct": 0.06055900621118013,
-     "vsControl": 0.5185339350195647
+     "vsControl": 0.5184292252370056
     },
     {
      "id": "oai-searchbot",
      "allowed": 659,
      "blocked": 31,
      "pct": 0.04704097116843703,
-     "vsControl": 0.5569044006069803
+     "vsControl": 0.5571573090541224
     },
     {
      "id": "perplexitybot",
      "allowed": 657,
      "blocked": 35,
      "pct": 0.0532724505327245,
-     "vsControl": 0.6958913223780749
+     "vsControl": 0.6948234459422583
     },
     {
      "id": "meta-externalagent",
      "allowed": 505,
      "blocked": 28,
      "pct": 0.055445544554455446,
-     "vsControl": 0.4499857653496979
+     "vsControl": 0.4491751804662538
     },
     {
      "id": "amazonbot",
      "allowed": 506,
      "blocked": 33,
      "pct": 0.06521739130434782,
-     "vsControl": 0.46043569283048635
+     "vsControl": 0.46038748408222663
     },
     {
      "id": "bytespider",
      "allowed": 226,
      "blocked": 21,
      "pct": 0.09292035398230089,
-     "vsControl": 0.3229189880879636
+     "vsControl": 0.32232453154670204
     },
     {
      "id": "applebot",
      "allowed": 234,
      "blocked": 12,
      "pct": 0.05128205128205128,
-     "vsControl": 0.6566460359563807
+     "vsControl": 0.6592773221015296
     }
    ],
    "pct": 0.05805977462028417,
@@ -1111,42 +1111,42 @@
      "allowed": 168,
      "blocked": 7,
      "pct": 0.041666666666666664,
-     "vsControl": 0.3250404530744337
+     "vsControl": 0.32519215210355984
     },
     {
      "id": "gptbot",
      "allowed": 164,
      "blocked": 4,
      "pct": 0.024390243902439025,
-     "vsControl": 0.2088404341166977
+     "vsControl": 0.20879826207168956
     },
     {
      "id": "oai-searchbot",
      "allowed": 170,
      "blocked": 3,
      "pct": 0.01764705882352941,
-     "vsControl": 0.20891840607210627
+     "vsControl": 0.20901328273244782
     },
     {
      "id": "perplexitybot",
      "allowed": 170,
      "blocked": 2,
      "pct": 0.011764705882352941,
-     "vsControl": 0.15368087354702362
+     "vsControl": 0.15344504335598783
     },
     {
      "id": "meta-externalagent",
      "allowed": 124,
      "blocked": 4,
      "pct": 0.03225806451612903,
-     "vsControl": 0.2618004740801814
+     "vsControl": 0.2613288780362421
     },
     {
      "id": "amazonbot",
      "allowed": 124,
      "blocked": 6,
      "pct": 0.04838709677419355,
-     "vsControl": 0.34161357855165114
+     "vsControl": 0.3415778107706843
     },
     {
      "id": "bytespider",
@@ -1183,56 +1183,56 @@
      "allowed": 205,
      "blocked": 5,
      "pct": 0.024390243902439025,
-     "vsControl": 0.19026758228747337
+     "vsControl": 0.19035638171915698
     },
     {
      "id": "gptbot",
      "allowed": 203,
      "blocked": 5,
      "pct": 0.024630541871921183,
-     "vsControl": 0.21089797533952231
+     "vsControl": 0.210855387806386
     },
     {
      "id": "oai-searchbot",
      "allowed": 206,
      "blocked": 5,
      "pct": 0.024271844660194174,
-     "vsControl": 0.28734732226746007
+     "vsControl": 0.28747781605595574
     },
     {
      "id": "perplexitybot",
      "allowed": 207,
      "blocked": 5,
      "pct": 0.024154589371980676,
-     "vsControl": 0.3155283635627296
+     "vsControl": 0.3150441711415209
     },
     {
      "id": "meta-externalagent",
      "allowed": 173,
      "blocked": 2,
      "pct": 0.011560693641618497,
-     "vsControl": 0.0938244473582153
+     "vsControl": 0.09365543605923128
     },
     {
      "id": "amazonbot",
      "allowed": 172,
      "blocked": 2,
      "pct": 0.011627906976744186,
-     "vsControl": 0.08209318554342004
+     "vsControl": 0.0820845901852032
     },
     {
      "id": "bytespider",
      "allowed": 69,
      "blocked": 4,
      "pct": 0.057971014492753624,
-     "vsControl": 0.20146222583265636
+     "vsControl": 0.2010913571554304
     },
     {
      "id": "applebot",
      "allowed": 70,
      "blocked": 2,
      "pct": 0.02857142857142857,
-     "vsControl": 0.36584564860426927
+     "vsControl": 0.3673116508851379
     }
    ],
    "pct": 0.022988505747126436,
@@ -1245,35 +1245,35 @@
    }
   }
  ],
- "edgeMeasured": 53130,
+ "edgeMeasured": 53135,
  "series": [
   {
    "day": "2026-09-21",
-   "n": 20333,
-   "meanDelta": -2.74,
+   "n": 20335,
+   "meanDelta": -2.75,
    "opened": 460,
-   "closed": 8053
+   "closed": 8054
   },
   {
    "day": "2026-09-22",
-   "n": 20679,
+   "n": 20681,
    "meanDelta": -0.33,
-   "opened": 803,
-   "closed": 1712
+   "opened": 804,
+   "closed": 1713
   },
   {
    "day": "2026-09-23",
-   "n": 20240,
+   "n": 20242,
    "meanDelta": 0.23,
-   "opened": 1144,
-   "closed": 797
+   "opened": 1145,
+   "closed": 798
   },
   {
    "day": "2026-09-24",
-   "n": 3948,
-   "meanDelta": 1.02,
+   "n": 3950,
+   "meanDelta": 1.01,
    "opened": 638,
-   "closed": 88
+   "closed": 89
   },
   {
    "day": "2026-09-25",
@@ -1284,45 +1284,45 @@
   },
   {
    "day": "2026-09-26",
-   "n": 3608,
-   "meanDelta": 1.18,
-   "opened": 642,
+   "n": 3610,
+   "meanDelta": 1.19,
+   "opened": 643,
    "closed": 95
   },
   {
    "day": "2026-09-27",
-   "n": 965,
-   "meanDelta": 0.21,
+   "n": 967,
+   "meanDelta": 0.2,
    "opened": 13,
-   "closed": 8
+   "closed": 9
   },
   {
    "day": "2026-09-28",
-   "n": 1098,
-   "meanDelta": 0.09,
-   "opened": 28,
-   "closed": 32
+   "n": 1101,
+   "meanDelta": 0.1,
+   "opened": 29,
+   "closed": 33
   },
   {
    "day": "2026-09-29",
    "n": 565,
-   "meanDelta": 0.02,
+   "meanDelta": 0.01,
    "opened": 11,
-   "closed": 13
+   "closed": 14
   },
   {
    "day": "2026-09-30",
-   "n": 96,
-   "meanDelta": 0.3,
-   "opened": 8,
+   "n": 98,
+   "meanDelta": 0.39,
+   "opened": 10,
    "closed": 3
   },
   {
    "day": "2026-10-01",
-   "n": 633,
-   "meanDelta": 0.11,
-   "opened": 24,
-   "closed": 19
+   "n": 636,
+   "meanDelta": 0.13,
+   "opened": 25,
+   "closed": 18
   },
   {
    "day": "2026-10-02",
@@ -1340,52 +1340,52 @@
   },
   {
    "day": "2026-10-04",
-   "n": 3795,
+   "n": 3796,
    "meanDelta": -0.67,
    "opened": 181,
-   "closed": 509
+   "closed": 510
   },
   {
    "day": "2026-10-05",
-   "n": 3579,
+   "n": 3580,
    "meanDelta": -0.57,
-   "opened": 87,
+   "opened": 88,
    "closed": 358
   },
   {
    "day": "2026-10-06",
-   "n": 2833,
+   "n": 2835,
    "meanDelta": -0.08,
    "opened": 51,
-   "closed": 103
+   "closed": 104
   },
   {
    "day": "2026-10-07",
-   "n": 1663,
-   "meanDelta": 0.2,
+   "n": 1664,
+   "meanDelta": 0.19,
    "opened": 47,
-   "closed": 26
+   "closed": 27
   },
   {
    "day": "2026-10-08",
-   "n": 105,
-   "meanDelta": -0.35,
-   "opened": 4,
+   "n": 107,
+   "meanDelta": -0.1,
+   "opened": 5,
    "closed": 10
   },
   {
    "day": "2026-10-09",
-   "n": 303,
+   "n": 304,
    "meanDelta": 0.35,
    "opened": 15,
    "closed": 6
   },
   {
    "day": "2026-10-10",
-   "n": 191,
-   "meanDelta": 0.21,
+   "n": 193,
+   "meanDelta": 0.16,
    "opened": 9,
-   "closed": 4
+   "closed": 5
   },
   {
    "day": "2026-10-11",
@@ -1403,24 +1403,24 @@
   },
   {
    "day": "2026-10-13",
-   "n": 111,
-   "meanDelta": 0.06,
-   "opened": 4,
+   "n": 112,
+   "meanDelta": 0.13,
+   "opened": 5,
    "closed": 2
   },
   {
    "day": "2026-10-14",
-   "n": 287,
+   "n": 288,
    "meanDelta": -0.44,
    "opened": 11,
    "closed": 18
   },
   {
    "day": "2026-10-15",
-   "n": 101,
-   "meanDelta": 0.23,
+   "n": 102,
+   "meanDelta": 0.07,
    "opened": 5,
-   "closed": 2
+   "closed": 3
   },
   {
    "day": "2026-10-16",
@@ -1431,16 +1431,16 @@
   },
   {
    "day": "2026-10-17",
-   "n": 158,
-   "meanDelta": 0.09,
-   "opened": 6,
+   "n": 160,
+   "meanDelta": 0.1,
+   "opened": 7,
    "closed": 3
   },
   {
    "day": "2026-10-18",
-   "n": 186,
-   "meanDelta": -0.23,
-   "opened": 4,
+   "n": 188,
+   "meanDelta": -0.16,
+   "opened": 5,
    "closed": 6
   },
   {
@@ -1459,21 +1459,21 @@
   },
   {
    "day": "2026-10-21",
-   "n": 132,
-   "meanDelta": 0.29,
+   "n": 134,
+   "meanDelta": 0.24,
    "opened": 5,
-   "closed": 4
+   "closed": 5
   },
   {
    "day": "2026-10-22",
-   "n": 108,
+   "n": 110,
    "meanDelta": -0.13,
    "opened": 0,
    "closed": 3
   },
   {
    "day": "2026-10-23",
-   "n": 164,
+   "n": 165,
    "meanDelta": 0.05,
    "opened": 7,
    "closed": 1
@@ -1487,52 +1487,52 @@
   },
   {
    "day": "2026-10-25",
-   "n": 212,
-   "meanDelta": 0.1,
-   "opened": 8,
-   "closed": 6
+   "n": 214,
+   "meanDelta": -0.04,
+   "opened": 9,
+   "closed": 7
   },
   {
    "day": "2026-10-26",
-   "n": 136,
-   "meanDelta": 0.03,
-   "opened": 1,
+   "n": 137,
+   "meanDelta": 0.31,
+   "opened": 2,
    "closed": 0
   },
   {
    "day": "2026-10-27",
-   "n": 106,
-   "meanDelta": -0.06,
-   "opened": 3,
+   "n": 108,
+   "meanDelta": 0.03,
+   "opened": 4,
    "closed": 2
   },
   {
    "day": "2026-10-28",
-   "n": 394,
+   "n": 395,
    "meanDelta": -0.26,
    "opened": 16,
    "closed": 31
   },
   {
    "day": "2026-10-29",
-   "n": 261,
-   "meanDelta": -0.03,
+   "n": 262,
+   "meanDelta": -0.16,
    "opened": 4,
-   "closed": 5
+   "closed": 6
   },
   {
    "day": "2026-10-30",
-   "n": 548,
-   "meanDelta": -0.03,
-   "opened": 13,
+   "n": 550,
+   "meanDelta": 0.02,
+   "opened": 14,
    "closed": 17
   },
   {
    "day": "2026-10-31",
-   "n": 468,
-   "meanDelta": 0.02,
+   "n": 469,
+   "meanDelta": -0.03,
    "opened": 24,
-   "closed": 14
+   "closed": 15
   },
   {
    "day": "2026-11-01",
@@ -1543,17 +1543,17 @@
   },
   {
    "day": "2026-11-02",
-   "n": 84,
-   "meanDelta": 0,
-   "opened": 3,
+   "n": 86,
+   "meanDelta": 0.15,
+   "opened": 4,
    "closed": 2
   },
   {
    "day": "2026-11-03",
-   "n": 207,
-   "meanDelta": -0.34,
+   "n": 208,
+   "meanDelta": -0.48,
    "opened": 5,
-   "closed": 8
+   "closed": 9
   },
   {
    "day": "2026-11-04",
@@ -1565,15 +1565,15 @@
   {
    "day": "2026-11-05",
    "n": 461,
-   "meanDelta": 0.01,
+   "meanDelta": 0.03,
    "opened": 17,
-   "closed": 11
+   "closed": 10
   },
   {
    "day": "2026-11-06",
-   "n": 116,
-   "meanDelta": -0.49,
-   "opened": 0,
+   "n": 118,
+   "meanDelta": -0.06,
+   "opened": 1,
    "closed": 5
   },
   {
@@ -1592,77 +1592,77 @@
   },
   {
    "day": "2026-11-09",
-   "n": 394,
-   "meanDelta": 0.12,
-   "opened": 11,
-   "closed": 6
+   "n": 395,
+   "meanDelta": 0.04,
+   "opened": 10,
+   "closed": 7
   },
   {
    "day": "2026-11-10",
-   "n": 616,
-   "meanDelta": 0.14,
+   "n": 617,
+   "meanDelta": 0.1,
    "opened": 20,
    "closed": 23
   },
   {
    "day": "2026-11-11",
-   "n": 1248,
-   "meanDelta": -0.17,
-   "opened": 107,
+   "n": 1250,
+   "meanDelta": -0.15,
+   "opened": 109,
    "closed": 123
   },
   {
    "day": "2026-11-12",
-   "n": 848,
-   "meanDelta": 0.13,
+   "n": 850,
+   "meanDelta": 0.12,
    "opened": 40,
-   "closed": 24
+   "closed": 25
   },
   {
    "day": "2026-11-13",
-   "n": 4157,
-   "meanDelta": 1.11,
+   "n": 4159,
+   "meanDelta": 1.1,
    "opened": 953,
-   "closed": 321
+   "closed": 322
   },
   {
    "day": "2026-11-14",
-   "n": 4022,
+   "n": 4024,
    "meanDelta": 0.08,
    "opened": 69,
-   "closed": 83
+   "closed": 82
   },
   {
    "day": "2026-11-15",
-   "n": 4136,
+   "n": 4138,
    "meanDelta": -0.04,
-   "opened": 68,
-   "closed": 72
+   "opened": 67,
+   "closed": 73
   },
   {
    "day": "2026-11-16",
-   "n": 4076,
+   "n": 4078,
    "meanDelta": -0.02,
-   "opened": 66,
+   "opened": 67,
    "closed": 67
   },
   {
    "day": "2026-11-17",
-   "n": 948,
-   "meanDelta": -0.04,
+   "n": 950,
+   "meanDelta": 0,
    "opened": 34,
-   "closed": 33
+   "closed": 32
   },
   {
    "day": "2026-11-18",
-   "n": 403,
-   "meanDelta": 0.15,
+   "n": 406,
+   "meanDelta": 0.08,
    "opened": 12,
-   "closed": 11
+   "closed": 12
   },
   {
    "day": "2026-11-19",
-   "n": 3954,
+   "n": 3956,
    "meanDelta": 0.04,
    "opened": 110,
    "closed": 130
@@ -1676,24 +1676,24 @@
   },
   {
    "day": "2026-11-21",
-   "n": 3924,
+   "n": 3926,
    "meanDelta": 0.08,
-   "opened": 104,
+   "opened": 102,
    "closed": 72
   },
   {
    "day": "2026-11-22",
-   "n": 1892,
-   "meanDelta": 0,
-   "opened": 26,
+   "n": 1895,
+   "meanDelta": 0.02,
+   "opened": 27,
    "closed": 42
   },
   {
    "day": "2026-11-23",
-   "n": 3922,
+   "n": 3924,
    "meanDelta": 0.01,
-   "opened": 71,
-   "closed": 84
+   "opened": 72,
+   "closed": 82
   },
   {
    "day": "2026-11-24",
@@ -1704,73 +1704,80 @@
   },
   {
    "day": "2026-11-25",
-   "n": 106,
-   "meanDelta": -0.32,
+   "n": 107,
+   "meanDelta": -0.7,
    "opened": 4,
-   "closed": 6
+   "closed": 7
   },
   {
    "day": "2026-11-26",
-   "n": 50,
-   "meanDelta": -0.14,
-   "opened": 1,
+   "n": 51,
+   "meanDelta": 0.73,
+   "opened": 2,
    "closed": 4
   },
   {
    "day": "2026-11-27",
-   "n": 1040,
-   "meanDelta": 0.27,
+   "n": 1042,
+   "meanDelta": 0.28,
    "opened": 60,
-   "closed": 60
+   "closed": 59
   },
   {
    "day": "2026-11-28",
-   "n": 210,
-   "meanDelta": 0.07,
+   "n": 212,
+   "meanDelta": 0.04,
    "opened": 8,
-   "closed": 3
+   "closed": 4
   },
   {
    "day": "2026-11-29",
-   "n": 893,
-   "meanDelta": -0.17,
+   "n": 895,
+   "meanDelta": -0.18,
    "opened": 22,
    "closed": 34
   },
   {
    "day": "2026-11-30",
-   "n": 1081,
-   "meanDelta": -0.21,
-   "opened": 46,
+   "n": 1082,
+   "meanDelta": -0.28,
+   "opened": 45,
    "closed": 43
   },
   {
    "day": "2026-12-01",
-   "n": 806,
-   "meanDelta": -0.14,
+   "n": 807,
+   "meanDelta": -0.13,
    "opened": 31,
    "closed": 42
   },
   {
    "day": "2026-12-02",
-   "n": 3941,
-   "meanDelta": 0.32,
+   "n": 3942,
+   "meanDelta": 0.3,
    "opened": 212,
-   "closed": 176
+   "closed": 178
   },
   {
    "day": "2026-12-03",
-   "n": 1989,
-   "meanDelta": -0.06,
-   "opened": 32,
-   "closed": 43
+   "n": 1990,
+   "meanDelta": -0.07,
+   "opened": 33,
+   "closed": 44
   },
   {
    "day": "2026-12-04",
-   "n": 229,
-   "meanDelta": 0.64,
-   "opened": 11,
-   "closed": 7
+   "n": 381,
+   "meanDelta": 0.67,
+   "opened": 24,
+   "closed": 13
+  },
+  {
+   "day": "2026-12-05",
+   "n": 96,
+   "meanDelta": 0.57,
+   "opened": 7,
+   "closed": 2
   }
  ]
 }
