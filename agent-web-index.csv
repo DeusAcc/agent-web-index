@@ -2618,8 +2618,8 @@ gayathrisarees.com,,94,A+,1,Cloudflare,2026-12-04,100,100,100,100,68,75,94,serve
 peer-1.com.br,,94,A+,1,,2026-12-04,100,100,100,100,90,70,56,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 captharry.com,,94,A+,1,Cloudflare,2026-12-04,100,100,100,100,60,75,100,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 fastly.net,36,93,A+,0,Fastly,2026-12-06,100,100,100,84,55,100,88,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-samsung.com,92,93,A+,0,Akamai,2026-12-05,100,100,100,100,60,75,88,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-sentry.io,94,93,A+,0,Vercel,2026-12-05,100,100,100,84,86,75,96,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+samsung.com,92,93,A+,0,Akamai,2026-12-06,100,100,100,100,60,75,88,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+sentry.io,94,93,A+,0,Vercel,2026-12-06,100,100,100,84,86,75,96,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 dropbox.com,140,93,A+,0,,2026-12-04,100,100,100,100,65,75,73,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 calendly.com,373,93,A+,0,Cloudflare,2026-12-04,100,100,100,84,85,75,81,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 onetrust.com,624,93,A+,0,Cloudflare,2026-12-04,100,100,100,100,60,75,94,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -5532,8 +5532,8 @@ dexin-game.com,,92,A,1,,2026-12-04,100,100,100,100,87,45,77,served,served,robots
 funeral.com,,92,A,1,Cloudflare,2026-12-04,100,100,100,84,83,75,67,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 dockandbay.com,,92,A,1,Cloudflare,2026-12-04,100,100,100,84,75,75,90,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 qskinz.com,,92,A,1,Cloudflare,2026-12-04,100,100,100,100,51,75,92,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-opera.com,91,91,A,0,,2026-12-05,100,100,100,84,60,75,95,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-ui.com,110,91,A,0,AWS CloudFront,2026-12-05,100,100,100,100,70,45,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+opera.com,91,91,A,0,,2026-12-06,100,100,100,84,60,75,95,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+ui.com,110,91,A,0,AWS CloudFront,2026-12-06,100,100,100,100,70,45,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 ubuntu.com,232,91,A,0,,2026-12-04,100,100,100,67,85,75,92,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 hcaptcha.com,258,91,A,0,Cloudflare,2026-12-04,100,100,100,100,60,75,47,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 amplitude.com,285,91,A,0,Vercel,2026-12-04,100,100,90,100,59,75,87,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -9029,8 +9029,8 @@ aachen2026.com,,90,A,1,,2026-12-04,100,100,100,100,87,45,38,served,served,robots
 outdoorlimited.com,,90,A,1,Cloudflare,2026-12-04,100,100,100,100,60,45,98,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 fortunateone.com,,90,A,1,Cloudflare,2026-12-06,100,100,100,84,65,75,64,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 wordpress.org,48,89,A,1,,2026-12-04,88,100,100,100,73,55,96,served,served,robots-allowed,challenged,served,robots-allowed,served,served,served,served
-f5.com,99,89,A,0,Vercel,2026-12-05,100,100,100,84,69,45,99,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-capgemini.com,100,89,A,0,,2026-12-05,100,100,100,100,30,70,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+f5.com,99,89,A,0,Vercel,2026-12-06,100,100,100,84,69,45,99,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+capgemini.com,100,89,A,0,,2026-12-06,100,100,100,100,30,70,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 launchdarkly.com,363,89,A,0,Netlify,2026-12-04,100,100,100,67,71,75,84,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 hotjar.com,592,89,A,0,Vercel,2026-12-04,100,100,100,100,52,45,88,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 singular.net,777,89,A,1,Cloudflare,2026-12-02,88,100,100,100,60,75,81,served,served,robots-allowed,challenged,served,robots-allowed,served,served,served,served
@@ -10605,7 +10605,7 @@ ani-mecha.com,,89,A,1,Cloudflare,2026-12-04,100,100,100,67,90,75,55,served,serve
 motortrade.com.ph,,89,A,1,Cloudflare,2026-12-04,88,100,100,100,60,70,90,served,served,robots-allowed,error,served,robots-allowed,served,served,served,served
 algabre.ch,,89,A,1,Fastly,2026-12-04,100,100,100,67,92,45,100,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 elitehubs.com,,89,A,1,Cloudflare,2026-12-04,100,100,100,84,60,75,65,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-workers.dev,80,88,A,0,Cloudflare,2026-12-05,100,100,100,100,88,0,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+workers.dev,80,88,A,0,Cloudflare,2026-12-06,100,100,100,100,88,0,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 discord.com,167,88,A,0,Cloudflare,2026-12-05,100,100,100,100,56,45,67,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 forter.com,270,88,A,1,Cloudflare,2026-12-04,88,100,80,100,70,75,93,served,served,robots-allowed,challenged,served,robots-allowed,served,served,served,served
 tradingview.com,359,88,A,0,AWS CloudFront,2026-12-04,100,100,100,67,93,45,88,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -12249,7 +12249,7 @@ charak.com,,88,A,1,Cloudflare,2026-12-05,100,100,100,84,66,75,19,served,served,r
 ministryofsound.com,,88,A,1,Cloudflare,2026-12-06,88,100,100,100,54,70,67,served,served,robots-allowed,served,challenged,robots-allowed,served,served,served,served
 doubleclick.net,37,87,A,0,Google,2026-12-06,100,100,100,67,72,45,95,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 gandi.net,45,87,A,0,Fastly,2026-12-06,88,100,100,100,69,45,65,served,served,robots-allowed,served,served,robots-allowed,served,no-answer,served,served
-actify.nl,106,87,A,0,,2026-12-05,100,100,100,100,30,45,90,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+actify.nl,106,87,A,0,,2026-12-06,100,100,100,100,30,45,90,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 intuit.com,135,87,A,0,Akamai,2026-12-05,100,100,100,100,4,75,92,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 mozilla.com,292,87,A,0,Fastly,2026-12-04,100,100,100,100,75,0,98,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 gitlab.com,385,87,A,0,Cloudflare,2026-12-04,75,100,100,100,65,70,99,served,served,robots-allowed,challenged,served,robots-allowed,served,challenged,served,served
@@ -16517,7 +16517,7 @@ meta-ratings.kz,,85,A,1,,2026-11-30,75,100,100,100,74,45,96,challenged,served,ro
 mcdonalds.com.tr,,85,A,1,,2026-11-30,100,82,100,100,60,45,55,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 gymbeam.rs,,85,A,1,Cloudflare,2026-12-04,100,100,90,84,17,75,98,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 stirlingkit.com,,85,A,1,Cloudflare,2026-12-04,100,100,100,84,17,75,69,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-zoom.us,76,84,B,0,Cloudflare,2026-12-05,100,100,100,100,3,45,92,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+zoom.us,76,84,B,0,Cloudflare,2026-12-06,100,100,100,100,3,45,92,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 discord.gg,148,84,B,0,Cloudflare,2026-12-05,100,100,100,100,56,0,67,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 who.int,266,84,B,0,Cloudflare,2026-12-04,100,100,100,100,0,45,93,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 mediatek.com,506,84,B,0,Cloudflare,2026-12-04,100,100,100,84,74,0,80,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -17646,7 +17646,7 @@ miralogic.ru,,84,B,1,,2026-12-04,100,100,100,67,60,45,60,served,served,robots-al
 armsport.am,,84,B,1,Cloudflare,2026-12-04,100,100,100,100,0,70,38,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 brand.page,,84,B,1,AWS CloudFront,2026-12-04,75,100,100,100,56,45,99,served,served,robots-allowed,challenged,challenged,robots-allowed,served,served,served,served
 skipton.co.uk,,84,B,1,Fastly,2026-12-04,100,100,100,67,57,45,80,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-bit.ly,117,83,B,0,Google,2026-12-05,100,100,100,100,42,0,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+bit.ly,117,83,B,0,Google,2026-12-06,100,100,100,100,42,0,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 mts.ru,174,83,B,0,Qrator,2026-12-05,100,100,100,67,60,45,49,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 rubiconproject.com,192,83,B,0,Cloudflare,2026-12-05,63,100,100,100,53,75,81,challenged,served,robots-allowed,challenged,challenged,robots-allowed,served,served,served,served
 ivi.ru,504,83,B,0,Qrator,2026-12-04,100,100,100,67,60,45,58,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -18568,7 +18568,7 @@ emwd.com,,83,B,1,,2026-11-28,75,100,100,100,60,70,33,served,no-answer,robots-all
 socloz.com,,83,B,1,,2026-11-30,63,100,100,100,60,70,87,no-answer,no-answer,robots-allowed,no-answer,served,robots-allowed,served,served,served,served
 wildwestbootstore.com,,83,B,1,Cloudflare,2026-11-30,100,100,100,67,26,75,64,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 talkmobile.co.uk,,83,B,1,Fastly,2026-12-04,63,100,100,100,77,45,99,served,served,robots-allowed,challenged,challenged,robots-allowed,challenged,served,served,served
-nginx.com,96,82,B,0,Vercel,2026-12-05,100,100,100,84,51,0,93,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+nginx.com,96,82,B,0,Vercel,2026-12-06,100,100,100,84,51,0,93,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 applovin.com,162,82,B,0,Google,2026-12-05,88,100,100,100,25,45,55,served,served,robots-allowed,challenged,served,robots-allowed,served,served,served,served
 android.com,250,82,B,0,Google,2026-12-04,100,100,100,67,33,45,82,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 tp-link.com,394,82,B,0,AWS CloudFront,2026-12-04,100,100,100,67,23,45,98,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -19384,7 +19384,7 @@ allheadlinenews.com,,82,B,1,Cloudflare,2026-11-30,88,100,100,100,2,70,50,served,
 eraldo.com,,82,B,1,Cloudflare,2026-12-02,100,100,100,67,0,75,96,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 girlboss.com,,82,B,1,Cloudflare,2026-12-04,100,100,100,84,1,75,39,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 azure.com,28,81,B,0,Akamai,2026-12-06,100,100,100,67,65,0,86,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-google-analytics.com,115,81,B,0,Google,2026-12-05,100,100,100,67,60,0,95,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+google-analytics.com,115,81,B,0,Google,2026-12-06,100,100,100,67,60,0,95,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 hp.com,294,81,B,0,Akamai,2026-12-04,88,100,100,67,60,45,70,served,served,robots-allowed,challenged,served,robots-allowed,served,served,served,served
 mzstatic.com,296,81,B,0,,2026-12-04,100,100,100,100,28,0,62,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 ok.ru,316,81,B,0,,2026-12-04,100,100,100,67,33,45,56,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -20178,7 +20178,7 @@ mooinzen.de,,81,B,1,Cloudflare,2026-11-27,100,100,100,0,86,75,99,served,served,r
 hentaixdickgirl.com,,81,B,1,Cloudflare,2026-11-30,63,100,100,100,60,45,99,served,served,robots-allowed,served,challenged,robots-allowed,challenged,served,challenged,served
 sitebuilderreport.com,,81,B,1,Netlify,2026-12-04,100,100,100,67,30,45,72,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 lagreentouch.be,,81,B,1,Cloudflare,2026-12-04,100,100,50,84,36,75,98,served,served,robots-blocked,served,served,robots-allowed,served,served,served,served
-github.io,122,80,B,0,Fastly,2026-12-05,100,100,100,67,60,0,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+github.io,122,80,B,0,Fastly,2026-12-06,100,100,100,67,60,0,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 kaspersky.com,139,80,B,0,,2026-12-05,100,100,100,0,76,75,93,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 t-online.de,208,80,B,0,AWS CloudFront,2026-12-05,100,100,40,84,86,25,98,served,served,robots-blocked,served,served,robots-allowed,served,served,served,served
 elpais.com,666,80,B,0,,2026-12-02,88,100,60,100,83,25,59,served,served,robots-allowed,challenged,served,robots-allowed,served,served,served,served
@@ -21021,7 +21021,7 @@ fia.com.br,,80,B,1,Cloudflare,2026-11-27,88,100,100,100,2,45,66,served,served,ro
 scrapingbee.com,,80,B,1,Cloudflare,2026-12-02,100,100,100,0,89,75,62,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 aviandco.com,,80,B,1,Cloudflare,2026-12-04,100,100,100,0,73,75,98,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 lightroomqueen.com,,80,B,1,Cloudflare,2026-12-04,75,100,100,100,2,70,88,served,served,robots-allowed,challenged,challenged,robots-allowed,served,served,served,served
-criteo.com,127,79,B,0,Fastly,2026-12-05,100,100,100,67,1,45,81,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+criteo.com,127,79,B,0,Fastly,2026-12-06,100,100,100,67,1,45,81,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 pki.goog,226,79,B,0,Google,2026-12-04,100,100,100,0,91,45,100,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 weebly.com,360,79,B,0,Cloudflare,2026-12-04,75,100,100,67,60,45,99,served,served,robots-allowed,challenged,challenged,robots-allowed,served,served,served,served
 eventbrite.com,508,79,B,0,AWS CloudFront,2026-12-04,100,100,100,0,98,45,100,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -23193,7 +23193,7 @@ tmu.ac.in,,78,B,1,,2026-12-04,50,100,100,100,60,45,99,no-answer,no-answer,robots
 juniorsoccer-news.com,,78,B,1,Cloudflare,2026-12-04,88,100,100,67,1,70,85,served,served,robots-allowed,thin,served,robots-allowed,served,served,served,served
 github.com,29,77,B,0,,2026-12-06,100,100,90,0,66,75,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 cloud.microsoft,44,77,B,0,,2026-12-06,100,100,100,67,18,0,95,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-b-cdn.net,108,77,B,1,BunnyCDN,2026-12-05,100,100,100,67,40,0,60,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+b-cdn.net,108,77,B,1,BunnyCDN,2026-12-06,100,100,100,67,40,0,60,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 shopify.com,179,77,B,1,Cloudflare,2026-12-05,100,100,100,0,51,75,89,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 ip-api.com,381,77,B,0,,2026-12-04,100,100,100,0,77,45,90,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 uk.com,655,77,B,0,,2026-12-02,100,100,100,0,93,45,67,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -24395,6 +24395,7 @@ theministryofmagic.com,,77,B,1,Cloudflare,2026-11-28,100,100,100,0,60,75,61,serv
 metaspinslots.com,,77,B,1,Cloudflare,2026-11-29,63,100,100,100,60,0,100,served,served,robots-allowed,served,no-answer,robots-allowed,no-answer,served,no-answer,served
 timekettle.co,,77,B,1,Cloudflare,2026-12-04,100,100,100,0,51,75,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 sonicmtl.com,,77,B,1,Cloudflare,2026-12-04,38,100,100,100,60,70,100,challenged,served,robots-allowed,challenged,challenged,robots-allowed,challenged,served,served,challenged
+achmea.nl,104,76,B,0,,2026-12-06,88,100,100,0,98,45,98,served,served,robots-allowed,served,no-answer,robots-allowed,served,served,served,served
 doubleverify.com,348,76,B,0,Cloudflare,2026-12-04,100,100,100,0,82,45,61,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 go.com,456,76,B,0,AWS CloudFront,2026-12-04,100,100,80,0,92,45,96,served,served,robots-allowed,served,served,robots-blocked,served,served,served,served
 cnet.com,718,76,B,1,,2026-12-02,88,100,10,100,74,70,63,served,served,robots-blocked,challenged,served,robots-allowed,served,served,served,served
@@ -25593,7 +25594,7 @@ allaboutarmy.gr,,76,B,1,Cloudflare,2026-12-04,50,100,100,100,34,70,57,challenged
 fillingspaces.com,,76,B,1,Cloudflare,2026-12-04,100,100,100,0,60,75,56,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 qcy.com,,76,B,1,Cloudflare,2026-12-04,100,100,100,0,45,75,86,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 gub.ax,,76,B,1,,2026-12-04,88,100,100,67,0,45,93,served,served,robots-allowed,served,served,robots-allowed,served,challenged,served,served
-afternic.com,134,75,B,0,Akamai,2026-12-05,100,100,100,0,54,45,98,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+afternic.com,134,75,B,0,Akamai,2026-12-06,100,100,100,0,54,45,98,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 doi.org,209,75,B,0,Cloudflare,2026-12-05,100,100,100,0,83,70,0,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 bbc.co.uk,231,75,B,0,Fastly,2026-12-04,100,100,10,67,95,45,79,served,served,robots-blocked,served,served,robots-blocked,served,served,served,served
 ea.com,317,75,B,0,,2026-12-04,100,100,80,0,84,75,45,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -27118,7 +27119,7 @@ money.org,,75,B,1,Cloudflare,2026-12-04,25,100,100,100,78,75,58,challenged,chall
 falconsecure.de,,75,B,1,,2026-12-04,38,100,100,100,60,70,45,challenged,served,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,served,served
 israeltoday.co.il,,75,B,1,Sucuri,2026-12-04,50,100,100,100,2,75,95,served,served,robots-allowed,challenged,challenged,robots-allowed,challenged,served,challenged,served
 office.com,20,74,C,0,,2026-12-06,88,100,100,67,19,0,95,served,challenged,robots-allowed,served,served,robots-allowed,served,served,served,served
-cloudflare-dns.com,72,74,C,0,Cloudflare,2026-12-05,100,100,100,0,99,0,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+cloudflare-dns.com,72,74,C,0,Cloudflare,2026-12-06,100,100,100,0,99,0,85,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 www.gov.uk,306,74,C,0,,2026-09-18,100,100,100,0,48,45,85,,,,,served,robots-allowed,served,,served,served
 dell.com,328,74,C,0,Akamai,2026-12-04,88,100,100,0,60,75,65,served,served,robots-allowed,challenged,served,robots-allowed,served,served,served,served
 opendns.com,355,74,C,0,,2026-12-04,100,93,100,0,60,45,95,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -28578,7 +28579,7 @@ veritas.be,,74,C,1,Fastly,2026-11-27,75,100,100,67,28,45,61,served,served,robots
 westinghouse.com,,74,C,1,Cloudflare,2026-11-27,100,100,100,0,22,75,91,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 kickbite.io,,74,C,1,Cloudflare,2026-12-04,88,100,100,0,93,45,62,served,served,robots-allowed,challenged,served,robots-allowed,served,served,served,served
 wep-inc.com,,74,C,1,,2026-12-05,100,100,100,0,27,70,80,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-openai.com,85,73,C,0,Cloudflare,2026-12-05,100,100,100,0,49,45,70,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+openai.com,85,73,C,0,Cloudflare,2026-12-06,100,100,100,0,49,45,70,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 lencr.org,191,73,C,0,Netlify,2026-12-05,100,100,100,0,70,25,70,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 bbc.com,211,73,C,0,Fastly,2026-12-05,100,100,10,67,88,45,62,served,served,robots-blocked,served,served,robots-blocked,served,served,served,served
 miui.com,215,73,C,0,,2026-12-05,100,100,100,0,100,0,60,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -29870,7 +29871,7 @@ yamamotonutrition.com,,73,C,1,Fastly,2026-12-02,38,100,100,100,56,45,63,served,s
 dvpl.in,,73,C,1,,2026-12-02,75,100,100,0,60,100,60,error,served,robots-allowed,error,served,robots-allowed,served,served,served,served
 solari.com,,73,C,1,,2026-12-04,100,100,100,0,28,70,68,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 microsoft.com,6,72,C,0,Azure Front Door,2026-12-06,88,100,100,0,61,45,97,served,served,robots-allowed,challenged,served,robots-allowed,served,served,served,served
-nginx.org,73,72,C,0,,2026-12-05,100,100,100,0,60,45,20,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+nginx.org,73,72,C,0,,2026-12-06,100,100,100,0,60,45,20,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 mit.edu,223,72,C,0,Akamai,2026-12-04,100,100,100,0,75,0,80,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 issuu.com,367,72,C,0,Fastly,2026-12-04,88,100,100,0,60,45,83,served,served,robots-allowed,challenged,served,robots-allowed,served,served,served,served
 360.cn,689,72,C,0,,2026-12-02,100,100,100,0,60,45,36,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -32045,7 +32046,7 @@ armchairjournal.com,,71,C,1,Cloudflare,2026-12-02,50,100,30,100,74,70,86,challen
 unicaribe.edu.do,,71,C,1,Fastly,2026-12-04,100,100,100,0,60,25,53,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 lmc896.org,,71,C,1,,2026-12-04,75,100,100,0,79,70,45,no-answer,served,robots-allowed,served,served,robots-allowed,served,no-answer,served,served
 magnoliabakery.com,,71,C,1,Cloudflare,2026-12-04,100,100,100,0,7,75,57,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-adobe.com,68,70,C,0,Fastly,2026-12-05,0,100,100,84,99,75,92,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
+adobe.com,68,70,C,0,Fastly,2026-12-06,0,100,100,84,99,75,92,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
 triplinkintl.com,164,70,C,0,,2026-12-05,100,100,100,0,53,0,89,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 telekom.net,182,70,C,0,Fastly,2026-12-05,100,100,100,0,60,0,77,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 scorecardresearch.com,262,70,C,0,,2026-09-18,100,100,100,0,60,0,75,,,,,served,robots-allowed,served,,served,served
@@ -33384,8 +33385,8 @@ datakojak.com,,70,C,1,,2026-11-27,75,59,100,100,26,45,48,no-answer,served,robots
 subterraneanpress.com,,70,C,1,Cloudflare,2026-12-04,100,100,100,0,67,0,60,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 bobmarley.com,,70,C,1,,2026-12-04,100,100,100,0,6,70,57,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 readthecloud.co,,70,C,1,Cloudflare,2026-12-04,38,100,100,100,0,70,80,challenged,served,robots-allowed,challenged,challenged,robots-allowed,challenged,served,served,challenged
-ntp.org,67,69,C,0,,2026-12-05,100,77,100,0,60,45,57,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-apache.org,128,69,C,0,Fastly,2026-12-05,100,100,100,0,56,0,70,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+ntp.org,67,69,C,0,,2026-12-06,100,77,100,0,60,45,57,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+apache.org,128,69,C,0,Fastly,2026-12-06,100,100,100,0,56,0,70,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 gravatar.com,158,69,C,1,,2026-12-05,88,100,60,0,60,75,91,served,served,robots-allowed,challenged,served,robots-blocked,served,served,served,served
 datadoghq.com,311,69,C,0,AWS CloudFront,2026-12-04,100,100,100,0,11,45,60,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 g.page,465,69,C,0,Google,2026-12-04,38,100,100,100,51,0,89,thin,served,robots-allowed,served,thin,robots-allowed,served,thin,thin,thin
@@ -34567,8 +34568,7 @@ mariaesschmecktmir.com,,69,C,1,,2026-12-02,38,100,100,100,4,55,70,challenged,ser
 puaschitz.at,,69,C,1,,2026-12-04,100,100,100,0,3,70,37,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 appgrowth.com,,69,C,1,Cloudflare,2026-12-04,38,100,100,100,60,0,67,challenged,served,robots-allowed,challenged,challenged,robots-allowed,challenged,served,served,challenged
 211.ca,,69,C,1,,2026-12-04,75,100,100,0,60,70,50,no-answer,served,robots-allowed,served,served,robots-allowed,served,no-answer,served,served
-windows.com,90,68,C,0,,2026-12-05,50,100,100,67,59,0,95,no-answer,no-answer,robots-allowed,no-answer,served,robots-allowed,served,no-answer,served,served
-mozilla.org,101,68,C,0,Fastly,2026-12-05,100,100,100,0,36,0,84,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+mozilla.org,101,68,C,0,Fastly,2026-12-06,100,100,100,0,36,0,84,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 pubmatic.com,239,68,C,0,AWS CloudFront,2026-12-04,0,100,100,100,60,75,86,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
 faphouse.com,999,68,C,0,Cloudflare,2026-12-02,100,100,100,0,30,0,92,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 faphouse2.com,1310,68,C,0,Cloudflare,2026-12-02,100,100,100,0,30,0,92,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -35632,7 +35632,7 @@ trumphotels.com,,68,C,1,Fastly,2026-12-04,75,100,100,0,40,75,53,served,served,ro
 orbooks.com,,68,C,1,Cloudflare,2026-12-04,100,100,100,0,61,0,45,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 wikipedia.org,31,67,C,0,,2026-12-06,63,100,100,0,88,45,55,served,challenged,robots-allowed,served,challenged,robots-allowed,served,challenged,served,served
 skype.com,49,67,C,0,,2026-12-06,88,94,100,0,80,0,68,served,challenged,robots-allowed,served,served,robots-allowed,served,served,served,served
-t.me,103,67,C,0,,2026-12-05,100,100,100,0,60,0,25,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+t.me,103,67,C,0,,2026-12-06,100,100,100,0,60,0,25,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 telegram.me,289,67,C,0,,2026-12-04,100,100,100,0,60,0,25,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 alibaba.com,310,67,C,0,Alibaba,2026-12-04,88,100,80,67,0,0,70,served,served,robots-allowed,thin,served,robots-blocked,served,served,served,served
 quickconnect.to,409,67,C,0,,2026-12-04,100,100,100,0,60,0,25,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -36330,8 +36330,9 @@ simsupply.com,,67,C,1,Cloudflare,2026-11-30,100,100,100,0,53,0,23,served,served,
 zbiam.pl,,67,C,1,,2026-12-02,25,100,100,100,30,45,72,challenged,served,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,served,challenged
 flyer.co.uk,,67,C,1,Cloudflare,2026-12-04,0,100,100,100,60,75,65,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
 hentaihaven.icu,,67,C,1,Cloudflare,2026-12-04,0,100,100,100,60,70,70,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
-vimeo.com,88,66,C,0,Cloudflare,2026-12-05,88,100,60,0,60,45,94,served,served,robots-allowed,served,served,robots-blocked,served,challenged,served,served
-amazonvideo.com,121,66,C,0,AWS CloudFront,2026-12-05,100,100,70,0,60,0,87,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+vimeo.com,88,66,C,0,Cloudflare,2026-12-06,88,100,60,0,60,45,94,served,served,robots-allowed,served,served,robots-blocked,served,challenged,served,served
+blogspot.com,95,66,C,0,Google,2026-12-06,100,100,100,0,40,0,40,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
+amazonvideo.com,121,66,C,0,AWS CloudFront,2026-12-06,100,100,70,0,60,0,87,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 inmobi.com,302,66,C,0,Google,2026-12-04,100,56,100,0,60,45,95,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 debian.org,314,66,C,0,,2026-12-04,100,100,100,0,1,25,67,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 aliyun.com,330,66,C,0,Alibaba,2026-12-04,100,100,100,0,30,0,54,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -37620,7 +37621,6 @@ blackwiredesigns.com,,65,C,1,Cloudflare,2026-11-22,75,100,90,0,33,70,56,served,s
 wmf-professional.com,,65,C,1,,2026-11-22,25,100,100,67,60,45,55,challenged,no-answer,robots-allowed,challenged,challenged,robots-allowed,no-answer,challenged,served,served
 mobileunlocks.com,,65,C,1,Cloudflare,2026-11-23,50,100,50,67,60,45,95,challenged,challenged,robots-blocked,challenged,served,robots-allowed,served,challenged,served,served
 lehner-versand.ch,,65,C,1,Cloudflare,2026-12-04,100,100,100,0,5,0,96,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-achmea.nl,104,64,C,0,,2026-12-05,38,100,100,0,98,45,98,no-answer,no-answer,robots-allowed,no-answer,no-answer,robots-allowed,served,no-answer,served,served
 ack.de,265,64,C,0,,2026-12-04,100,76,100,0,60,0,60,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 aol.com,468,64,C,0,AWS CloudFront,2026-12-04,100,100,60,0,27,45,60,served,served,robots-allowed,served,served,robots-blocked,served,served,served,served
 foxnews.com,516,64,C,0,Fastly,2026-12-04,38,100,30,100,6,100,100,challenged,served,robots-blocked,challenged,challenged,robots-blocked,challenged,challenged,served,served
@@ -38303,7 +38303,7 @@ hasoffers.com,,64,C,1,Cloudflare,2026-11-19,0,100,100,100,64,25,98,no-answer,no-
 forceamerica.com,,64,C,1,Fastly,2026-11-20,63,100,100,0,56,45,65,challenged,served,robots-allowed,served,challenged,robots-allowed,challenged,served,served,served
 touratech.com,,64,C,1,,2026-11-22,38,100,100,67,19,45,55,error,served,robots-allowed,served,error,robots-allowed,error,error,error,served
 german-railroads.de,,64,C,1,,2026-12-02,100,85,100,0,14,25,65,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-blogspot.com,95,63,C,0,Google,2026-12-05,88,100,100,0,40,0,40,served,served,robots-allowed,challenged,served,robots-allowed,served,served,served,served
+windows.com,90,63,C,0,,2026-12-06,13,100,100,67,59,45,95,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,served
 gmail.com,220,63,C,0,Google,2026-12-05,100,68,100,0,19,45,63,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 cisco.com,251,63,C,0,Akamai,2026-12-04,0,100,100,84,60,45,97,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
 steampowered.com,303,63,C,0,,2026-12-04,88,100,100,0,30,0,70,served,served,robots-allowed,error,served,robots-allowed,served,served,served,served
@@ -39705,7 +39705,7 @@ chaumet.com,,63,C,1,Cloudflare,2026-11-20,50,100,100,84,2,0,56,no-answer,served,
 institutdefrance.fr,,63,C,1,Cloudflare,2026-11-22,38,100,30,100,27,70,85,challenged,served,robots-blocked,challenged,challenged,robots-blocked,challenged,served,served,challenged
 zunsport.com,,63,C,1,Cloudflare,2026-11-23,100,100,100,0,1,0,62,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 epilepsy.org.uk,,63,C,1,Cloudflare,2026-12-04,0,100,100,100,56,25,94,no-answer,no-answer,robots-allowed,no-answer,no-answer,robots-allowed,no-answer,no-answer,no-answer,no-answer
-snapchat.com,130,62,C,0,Google,2026-12-05,88,100,30,0,60,45,100,served,served,robots-blocked,challenged,served,robots-blocked,served,served,served,served
+snapchat.com,130,62,C,0,Google,2026-12-06,88,100,30,0,60,45,100,served,served,robots-blocked,challenged,served,robots-blocked,served,served,served,served
 crpt.ru,293,62,C,0,DDoS-Guard,2026-12-04,100,100,100,0,13,0,20,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 intel.com,442,62,C,0,,2026-12-04,0,100,100,84,31,75,70,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
 wetteronline.de,1111,62,C,0,AWS CloudFront,2026-12-02,25,100,100,67,60,0,94,served,served,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
@@ -42932,7 +42932,7 @@ computer.com,,59,D,1,,2026-11-19,0,100,100,100,26,25,85,no-answer,no-answer,robo
 custom-cabinet-manufacturer.com,,59,D,1,Cloudflare,2026-11-19,0,100,100,100,60,0,68,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
 steptoe.com,,59,D,1,Cloudflare,2026-11-20,0,100,100,100,60,0,53,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
 eknjizara.hr,,59,D,1,Cloudflare,2026-11-21,25,100,30,100,30,70,67,challenged,served,robots-blocked,challenged,challenged,robots-blocked,challenged,challenged,served,challenged
-unity3d.com,131,58,D,0,,2026-12-05,0,100,90,67,53,45,99,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
+unity3d.com,131,58,D,0,,2026-12-06,0,100,90,67,53,45,99,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
 rakuten.co.jp,570,58,D,0,,2026-12-04,88,0,100,84,60,0,57,served,served,robots-allowed,thin,served,robots-allowed,served,served,served,served
 vivox.com,1456,58,D,0,,2026-12-02,0,100,100,84,55,0,93,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
 klikbca.com,1461,58,D,0,Google,2026-12-02,100,48,100,0,60,0,46,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
@@ -47850,7 +47850,7 @@ oriol.pro,,50,D,1,,2026-11-14,0,100,100,0,60,70,41,no-answer,no-answer,robots-al
 constructionenquirer.com,,50,D,1,Cloudflare,2026-11-15,50,100,30,0,60,45,55,challenged,served,robots-blocked,challenged,challenged,robots-blocked,challenged,served,served,served
 nscresearchcenter.org,,50,D,1,AWS CloudFront,2026-11-22,0,100,100,0,84,25,88,no-answer,no-answer,robots-allowed,no-answer,no-answer,robots-allowed,no-answer,no-answer,no-answer,no-answer
 enf-cmnf.cc,,50,D,1,Cloudflare,2026-12-04,0,100,100,0,57,70,55,challenged,challenged,robots-allowed,challenged,challenged,robots-allowed,challenged,challenged,challenged,challenged
-googlesyndication.com,61,49,D,0,Google,2026-12-05,25,100,100,0,60,0,38,thin,served,robots-allowed,served,thin,robots-allowed,thin,thin,thin,thin
+googlesyndication.com,61,49,D,0,Google,2026-12-06,25,100,100,0,60,0,38,thin,served,robots-allowed,served,thin,robots-allowed,thin,thin,thin,thin
 cnn.com,198,49,D,0,Fastly,2026-12-05,13,100,30,67,30,45,70,error,challenged,robots-blocked,error,error,robots-allowed,error,error,served,error
 statista.com,486,49,D,0,AWS CloudFront,2026-12-04,38,100,20,0,82,45,76,served,served,robots-blocked,challenged,challenged,robots-blocked,challenged,challenged,served,challenged
 withgoogle.com,636,49,D,0,Google,2026-12-02,25,100,100,0,60,0,38,thin,served,robots-allowed,served,thin,robots-allowed,thin,thin,thin,thin
@@ -50406,8 +50406,7 @@ hpgbrands.com,,49,D,1,Cloudflare,2026-11-19,38,100,30,67,17,0,73,challenged,serv
 queen-vegas.com,,49,D,1,Cloudflare,2026-11-21,0,100,30,100,44,0,96,challenged,no-answer,robots-blocked,challenged,challenged,robots-blocked,challenged,no-answer,no-answer,challenged
 ruwadalhayah.com,,49,D,1,Cloudflare,2026-11-27,38,100,30,0,54,70,47,challenged,served,robots-blocked,challenged,challenged,robots-blocked,challenged,served,served,challenged
 moomin.com,,49,D,1,Cloudflare,2026-12-04,0,100,0,100,59,45,79,challenged,challenged,robots-blocked,challenged,challenged,robots-blocked,challenged,challenged,challenged,challenged
-googledomains.com,57,48,D,0,Google,2026-12-05,100,0,100,0,60,0,45,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
-yandex.net,86,48,D,0,,2026-12-05,88,0,100,0,56,25,70,served,served,robots-allowed,thin,served,robots-allowed,served,served,served,served
+googledomains.com,57,48,D,0,Google,2026-12-06,100,0,100,0,60,0,45,served,served,robots-allowed,served,served,robots-allowed,served,served,served,served
 primevideo.com,668,48,D,0,AWS CloudFront,2026-12-02,50,100,70,0,22,0,61,served,challenged,robots-allowed,challenged,served,robots-allowed,served,challenged,served,challenged
 hbr.org,867,48,D,0,AWS CloudFront,2026-12-02,50,100,40,0,64,0,70,served,served,robots-blocked,challenged,challenged,robots-blocked,challenged,challenged,served,served
 kaspi.kz,1485,48,D,0,,2026-12-02,0,100,100,0,59,45,55,no-answer,no-answer,robots-allowed,no-answer,no-answer,robots-allowed,no-answer,no-answer,no-answer,no-answer
