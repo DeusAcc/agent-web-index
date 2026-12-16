@@ -1,0 +1,1860 @@
+{
+ "n": 54320,
+ "measured": 94885,
+ "failed": 23723,
+ "infra": 16435,
+ "updatedAt": "2026-12-16T16:39:44.718Z",
+ "meanScore": 74.2,
+ "medianScore": 75,
+ "grades": {
+  "C": 16153,
+  "A": 12931,
+  "B": 10567,
+  "D": 7797,
+  "A+": 4355,
+  "F": 2517
+ },
+ "anyBlocked": 14507,
+ "anyBlockedPct": 0.26706553755522827,
+ "allOpen": 39813,
+ "allOpenPct": 0.7329344624447717,
+ "needsJs": 4491,
+ "withLd": 26306,
+ "withLlms": 20943,
+ "withSignal": 1225,
+ "medianTokens": 1346,
+ "perBot": [
+  {
+   "id": "claudebot",
+   "n": 54320,
+   "served": 45726,
+   "robotsBlocked": 2636,
+   "edgeBlocked": 7346
+  },
+  {
+   "id": "gptbot",
+   "n": 54320,
+   "served": 46000,
+   "robotsBlocked": 3270,
+   "edgeBlocked": 6943
+  },
+  {
+   "id": "oai-searchbot",
+   "n": 54320,
+   "served": 49034,
+   "robotsBlocked": 811,
+   "edgeBlocked": 4991
+  },
+  {
+   "id": "perplexitybot",
+   "n": 54320,
+   "served": 48389,
+   "robotsBlocked": 1236,
+   "edgeBlocked": 5515
+  },
+  {
+   "id": "google-extended",
+   "n": 54320,
+   "robotsOnly": true,
+   "robotsBlocked": 2279,
+   "allowed": 52041,
+   "served": null,
+   "edgeBlocked": null
+  },
+  {
+   "id": "meta-externalagent",
+   "n": 45742,
+   "served": 40667,
+   "robotsBlocked": 1747,
+   "edgeBlocked": 4617
+  },
+  {
+   "id": "amazonbot",
+   "n": 45742,
+   "served": 39020,
+   "robotsBlocked": 1828,
+   "edgeBlocked": 5805
+  },
+  {
+   "id": "bytespider",
+   "n": 30204,
+   "served": 25357,
+   "robotsBlocked": 1356,
+   "edgeBlocked": 4034
+  },
+  {
+   "id": "applebot",
+   "n": 30204,
+   "served": 28636,
+   "robotsBlocked": 114,
+   "edgeBlocked": 1535
+  },
+  {
+   "id": "applebot-extended",
+   "n": 30204,
+   "robotsOnly": true,
+   "robotsBlocked": 1005,
+   "allowed": 29199,
+   "served": null,
+   "edgeBlocked": null
+  }
+ ],
+ "perEdge": [
+  {
+   "id": "Akamai",
+   "n": 845,
+   "allowedPairs": 4774,
+   "blockedPairs": 1871,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 744,
+     "blocked": 290,
+     "pct": 0.3897849462365591,
+     "vsControl": 3.080032954937705
+    },
+    {
+     "id": "gptbot",
+     "allowed": 703,
+     "blocked": 276,
+     "pct": 0.39260312944523473,
+     "vsControl": 3.375023161543571
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 811,
+     "blocked": 299,
+     "pct": 0.3686806411837238,
+     "vsControl": 4.386253727558133
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 766,
+     "blocked": 299,
+     "pct": 0.39033942558746737,
+     "vsControl": 5.00515269241712
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 608,
+     "blocked": 236,
+     "pct": 0.3881578947368421,
+     "vsControl": 3.3250595624864627
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 571,
+     "blocked": 228,
+     "pct": 0.39929947460595444,
+     "vsControl": 2.8383378006431483
+    },
+    {
+     "id": "bytespider",
+     "allowed": 267,
+     "blocked": 126,
+     "pct": 0.47191011235955055,
+     "vsControl": 1.6696234969446087
+    },
+    {
+     "id": "applebot",
+     "allowed": 304,
+     "blocked": 117,
+     "pct": 0.3848684210526316,
+     "vsControl": 4.585743545183714
+    }
+   ],
+   "pct": 0.3919145370758274,
+   "spread": {
+    "topId": "bytespider",
+    "topPct": 0.47191011235955055,
+    "bottomId": "oai-searchbot",
+    "bottomPct": 0.3686806411837238,
+    "ratio": 1.2799969937243996
+   }
+  },
+  {
+   "id": "Google",
+   "n": 838,
+   "allowedPairs": 5363,
+   "blockedPairs": 1699,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 805,
+     "blocked": 295,
+     "pct": 0.36645962732919257,
+     "vsControl": 2.895719138786582
+    },
+    {
+     "id": "gptbot",
+     "allowed": 795,
+     "blocked": 289,
+     "pct": 0.3635220125786163,
+     "vsControl": 3.125026573062267
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 823,
+     "blocked": 286,
+     "pct": 0.34750911300121506,
+     "vsControl": 4.134372603259137
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 816,
+     "blocked": 277,
+     "pct": 0.3394607843137255,
+     "vsControl": 4.352758002911869
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 635,
+     "blocked": 264,
+     "pct": 0.415748031496063,
+     "vsControl": 3.5614037134247107
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 656,
+     "blocked": 261,
+     "pct": 0.3978658536585366,
+     "vsControl": 2.8281472023938887
+    },
+    {
+     "id": "bytespider",
+     "allowed": 407,
+     "blocked": 19,
+     "pct": 0.04668304668304668,
+     "vsControl": 0.16516516516516516
+    },
+    {
+     "id": "applebot",
+     "allowed": 426,
+     "blocked": 8,
+     "pct": 0.018779342723004695,
+     "vsControl": 0.2237576401807069
+    }
+   ],
+   "pct": 0.31680029834048107,
+   "spread": {
+    "topId": "meta-externalagent",
+    "topPct": 0.415748031496063,
+    "bottomId": "applebot",
+    "bottomPct": 0.018779342723004695,
+    "ratio": 22.138582677165353
+   }
+  },
+  {
+   "id": "Sucuri",
+   "n": 101,
+   "allowedPairs": 703,
+   "blockedPairs": 201,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 100,
+     "blocked": 41,
+     "pct": 0.41,
+     "vsControl": 3.2397698364627496
+    },
+    {
+     "id": "gptbot",
+     "allowed": 99,
+     "blocked": 38,
+     "pct": 0.3838383838383838,
+     "vsControl": 3.2996767946667744
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 100,
+     "blocked": 37,
+     "pct": 0.37,
+     "vsControl": 4.401950354609929
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 100,
+     "blocked": 9,
+     "pct": 0.09,
+     "vsControl": 1.1540308582449372
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 86,
+     "blocked": 15,
+     "pct": 0.1744186046511628,
+     "vsControl": 1.4941142693080678
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 87,
+     "blocked": 13,
+     "pct": 0.14942528735632185,
+     "vsControl": 1.0621587766774598
+    },
+    {
+     "id": "bytespider",
+     "allowed": 65,
+     "blocked": 41,
+     "pct": 0.6307692307692307,
+     "vsControl": 2.231668915879442
+    },
+    {
+     "id": "applebot",
+     "allowed": 66,
+     "blocked": 7,
+     "pct": 0.10606060606060606,
+     "vsControl": 1.2637221269296741
+    }
+   ],
+   "pct": 0.28591749644381226,
+   "spread": {
+    "topId": "bytespider",
+    "topPct": 0.6307692307692307,
+    "bottomId": "perplexitybot",
+    "bottomPct": 0.09,
+    "ratio": 7.0085470085470085
+   }
+  },
+  {
+   "id": "AWS CloudFront",
+   "n": 3326,
+   "allowedPairs": 18762,
+   "blockedPairs": 3105,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 3020,
+     "blocked": 508,
+     "pct": 0.16821192052980133,
+     "vsControl": 1.3291900152827307
+    },
+    {
+     "id": "gptbot",
+     "allowed": 2926,
+     "blocked": 534,
+     "pct": 0.1825017088174983,
+     "vsControl": 1.5688807553589752
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 3224,
+     "blocked": 480,
+     "pct": 0.1488833746898263,
+     "vsControl": 1.7712897946254156
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 3129,
+     "blocked": 467,
+     "pct": 0.14924896132949825,
+     "vsControl": 1.9137545215027367
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 2306,
+     "blocked": 405,
+     "pct": 0.1756287944492628,
+     "vsControl": 1.504481063891298
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 2326,
+     "blocked": 399,
+     "pct": 0.17153912295786758,
+     "vsControl": 1.2193504072625392
+    },
+    {
+     "id": "bytespider",
+     "allowed": 865,
+     "blocked": 195,
+     "pct": 0.2254335260115607,
+     "vsControl": 0.7975864516783288
+    },
+    {
+     "id": "applebot",
+     "allowed": 966,
+     "blocked": 117,
+     "pct": 0.12111801242236025,
+     "vsControl": 1.4431325442400096
+    }
+   ],
+   "pct": 0.16549408378637673,
+   "spread": {
+    "topId": "bytespider",
+    "topPct": 0.2254335260115607,
+    "bottomId": "applebot",
+    "bottomPct": 0.12111801242236025,
+    "ratio": 1.8612716763005779
+   }
+  },
+  {
+   "id": "Azure Front Door",
+   "n": 329,
+   "allowedPairs": 1754,
+   "blockedPairs": 211,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 293,
+     "blocked": 33,
+     "pct": 0.11262798634812286,
+     "vsControl": 0.8899725680785046
+    },
+    {
+     "id": "gptbot",
+     "allowed": 291,
+     "blocked": 30,
+     "pct": 0.10309278350515463,
+     "vsControl": 0.8862398336191283
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 305,
+     "blocked": 30,
+     "pct": 0.09836065573770492,
+     "vsControl": 1.1702127659574468
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 303,
+     "blocked": 27,
+     "pct": 0.0891089108910891,
+     "vsControl": 1.1426048101435022
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 222,
+     "blocked": 27,
+     "pct": 0.12162162162162163,
+     "vsControl": 1.0418418418418418
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 225,
+     "blocked": 14,
+     "pct": 0.06222222222222222,
+     "vsControl": 0.4422938085446653
+    },
+    {
+     "id": "bytespider",
+     "allowed": 56,
+     "blocked": 18,
+     "pct": 0.32142857142857145,
+     "vsControl": 1.137218045112782
+    },
+    {
+     "id": "applebot",
+     "allowed": 59,
+     "blocked": 32,
+     "pct": 0.5423728813559322,
+     "vsControl": 6.462424048608891
+    }
+   ],
+   "pct": 0.12029646522234892,
+   "spread": {
+    "topId": "applebot",
+    "topPct": 0.5423728813559322,
+    "bottomId": "amazonbot",
+    "bottomPct": 0.06222222222222222,
+    "ratio": 8.716707021791768
+   }
+  },
+  {
+   "id": "no known edge",
+   "n": 13715,
+   "allowedPairs": 83303,
+   "blockedPairs": 9779,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 13046,
+     "blocked": 1651,
+     "pct": 0.12655219990801778
+    },
+    {
+     "id": "gptbot",
+     "allowed": 12869,
+     "blocked": 1497,
+     "pct": 0.11632605486051752
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 13420,
+     "blocked": 1128,
+     "pct": 0.08405365126676602
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 13297,
+     "blocked": 1037,
+     "pct": 0.07798751598104836
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 10408,
+     "blocked": 1215,
+     "pct": 0.11673712528823982
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 10371,
+     "blocked": 1459,
+     "pct": 0.14068074438337672
+    },
+    {
+     "id": "bytespider",
+     "allowed": 4840,
+     "blocked": 1368,
+     "pct": 0.28264462809917357
+    },
+    {
+     "id": "applebot",
+     "allowed": 5052,
+     "blocked": 424,
+     "pct": 0.08392715756136183
+    }
+   ],
+   "pct": 0.1173907302258022,
+   "spread": {
+    "topId": "bytespider",
+    "topPct": 0.28264462809917357,
+    "bottomId": "perplexitybot",
+    "bottomPct": 0.07798751598104836,
+    "ratio": 3.624229141595671
+   }
+  },
+  {
+   "id": "DDoS-Guard",
+   "n": 330,
+   "allowedPairs": 1951,
+   "blockedPairs": 209,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 326,
+     "blocked": 39,
+     "pct": 0.1196319018404908,
+     "vsControl": 0.9453166513694992
+    },
+    {
+     "id": "gptbot",
+     "allowed": 312,
+     "blocked": 41,
+     "pct": 0.13141025641025642,
+     "vsControl": 1.1296717366356646
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 327,
+     "blocked": 32,
+     "pct": 0.09785932721712538,
+     "vsControl": 1.1642483787711193
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 327,
+     "blocked": 26,
+     "pct": 0.07951070336391437,
+     "vsControl": 1.0195311693635192
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 246,
+     "blocked": 28,
+     "pct": 0.11382113821138211,
+     "vsControl": 0.9750209107029342
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 245,
+     "blocked": 31,
+     "pct": 0.12653061224489795,
+     "vsControl": 0.8994167097956386
+    },
+    {
+     "id": "bytespider",
+     "allowed": 84,
+     "blocked": 9,
+     "pct": 0.10714285714285714,
+     "vsControl": 0.3790726817042606
+    },
+    {
+     "id": "applebot",
+     "allowed": 84,
+     "blocked": 3,
+     "pct": 0.03571428571428571,
+     "vsControl": 0.42553908355795145
+    }
+   ],
+   "pct": 0.1071245515120451,
+   "spread": {
+    "topId": "gptbot",
+    "topPct": 0.13141025641025642,
+    "bottomId": "applebot",
+    "bottomPct": 0.03571428571428571,
+    "ratio": 3.6794871794871797
+   }
+  },
+  {
+   "id": "Cloudflare",
+   "n": 30915,
+   "allowedPairs": 217584,
+   "blockedPairs": 21878,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 29749,
+     "blocked": 4100,
+     "pct": 0.1378197586473495,
+     "vsControl": 1.0890348705713637
+    },
+    {
+     "id": "gptbot",
+     "allowed": 29502,
+     "blocked": 3854,
+     "pct": 0.13063521117212393,
+     "vsControl": 1.1230090397956332
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 30769,
+     "blocked": 2463,
+     "pct": 0.0800481003607527,
+     "vsControl": 0.9523453074834232
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 30672,
+     "blocked": 3143,
+     "pct": 0.10247130933750652,
+     "vsControl": 1.3139450340027234
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 26970,
+     "blocked": 2232,
+     "pct": 0.08275862068965517,
+     "vsControl": 0.708931460195828
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 26899,
+     "blocked": 3218,
+     "pct": 0.11963270010037548,
+     "vsControl": 0.8503843267587349
+    },
+    {
+     "id": "bytespider",
+     "allowed": 21131,
+     "blocked": 2102,
+     "pct": 0.09947470540911457,
+     "vsControl": 0.35194267118429423
+    },
+    {
+     "id": "applebot",
+     "allowed": 21892,
+     "blocked": 766,
+     "pct": 0.03498995066691029,
+     "vsControl": 0.41690856313497826
+    }
+   ],
+   "pct": 0.10054967277005662,
+   "spread": {
+    "topId": "claudebot",
+    "topPct": 0.1378197586473495,
+    "bottomId": "applebot",
+    "bottomPct": 0.03498995066691029,
+    "ratio": 3.938838324161586
+   }
+  },
+  {
+   "id": "Fastly",
+   "n": 1636,
+   "allowedPairs": 9031,
+   "blockedPairs": 898,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 1416,
+     "blocked": 219,
+     "pct": 0.15466101694915255,
+     "vsControl": 1.2221124331427282
+    },
+    {
+     "id": "gptbot",
+     "allowed": 1408,
+     "blocked": 208,
+     "pct": 0.14772727272727273,
+     "vsControl": 1.2699413979474101
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 1492,
+     "blocked": 92,
+     "pct": 0.06166219839142091,
+     "vsControl": 0.7336052326355218
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 1457,
+     "blocked": 88,
+     "pct": 0.060398078242964996,
+     "vsControl": 0.7744582896785974
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 1057,
+     "blocked": 105,
+     "pct": 0.09933774834437085,
+     "vsControl": 0.8509524977516146
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 1078,
+     "blocked": 89,
+     "pct": 0.08256029684601113,
+     "vsControl": 0.5868628091775061
+    },
+    {
+     "id": "bytespider",
+     "allowed": 522,
+     "blocked": 70,
+     "pct": 0.13409961685823754,
+     "vsControl": 0.47444601286101584
+    },
+    {
+     "id": "applebot",
+     "allowed": 601,
+     "blocked": 27,
+     "pct": 0.04492512479201331,
+     "vsControl": 0.5352871001161587
+    }
+   ],
+   "pct": 0.09943527848521759,
+   "spread": {
+    "topId": "claudebot",
+    "topPct": 0.15466101694915255,
+    "bottomId": "applebot",
+    "bottomPct": 0.04492512479201331,
+    "ratio": 3.4426396735718767
+   }
+  },
+  {
+   "id": "Varnish",
+   "n": 436,
+   "allowedPairs": 2328,
+   "blockedPairs": 199,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 383,
+     "blocked": 38,
+     "pct": 0.09921671018276762,
+     "vsControl": 0.7839983046907246
+    },
+    {
+     "id": "gptbot",
+     "allowed": 363,
+     "blocked": 38,
+     "pct": 0.1046831955922865,
+     "vsControl": 0.8999118530909386
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 408,
+     "blocked": 22,
+     "pct": 0.05392156862745098,
+     "vsControl": 0.6415136976776527
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 392,
+     "blocked": 22,
+     "pct": 0.05612244897959184,
+     "vsControl": 0.7196337551414008
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 291,
+     "blocked": 25,
+     "pct": 0.0859106529209622,
+     "vsControl": 0.7359325725114194
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 289,
+     "blocked": 28,
+     "pct": 0.09688581314878893,
+     "vsControl": 0.6886927814709322
+    },
+    {
+     "id": "bytespider",
+     "allowed": 95,
+     "blocked": 18,
+     "pct": 0.18947368421052632,
+     "vsControl": 0.6703601108033241
+    },
+    {
+     "id": "applebot",
+     "allowed": 107,
+     "blocked": 8,
+     "pct": 0.07476635514018691,
+     "vsControl": 0.8908481749250573
+    }
+   ],
+   "pct": 0.08548109965635739,
+   "spread": {
+    "topId": "bytespider",
+    "topPct": 0.18947368421052632,
+    "bottomId": "oai-searchbot",
+    "bottomPct": 0.05392156862745098,
+    "ratio": 3.5138755980861243
+   }
+  },
+  {
+   "id": "BunnyCDN",
+   "n": 133,
+   "allowedPairs": 802,
+   "blockedPairs": 65,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 127,
+     "blocked": 8,
+     "pct": 0.06299212598425197,
+     "vsControl": 0.4977560724352218
+    },
+    {
+     "id": "gptbot",
+     "allowed": 125,
+     "blocked": 9,
+     "pct": 0.072,
+     "vsControl": 0.6189498997995991
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 131,
+     "blocked": 10,
+     "pct": 0.07633587786259542,
+     "vsControl": 0.9081803908830058
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 131,
+     "blocked": 13,
+     "pct": 0.09923664122137404,
+     "vsControl": 1.2724682915338579
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 100,
+     "blocked": 8,
+     "pct": 0.08,
+     "vsControl": 0.6853004115226338
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 102,
+     "blocked": 9,
+     "pct": 0.08823529411764706,
+     "vsControl": 0.6272023545538847
+    },
+    {
+     "id": "bytespider",
+     "allowed": 42,
+     "blocked": 6,
+     "pct": null,
+     "vsControl": null
+    },
+    {
+     "id": "applebot",
+     "allowed": 44,
+     "blocked": 2,
+     "pct": null,
+     "vsControl": null
+    }
+   ],
+   "pct": 0.08104738154613467,
+   "spread": {
+    "topId": "perplexitybot",
+    "topPct": 0.09923664122137404,
+    "bottomId": "claudebot",
+    "bottomPct": 0.06299212598425197,
+    "ratio": 1.575381679389313
+   }
+  },
+  {
+   "id": "Qrator",
+   "n": 184,
+   "allowedPairs": 1082,
+   "blockedPairs": 78,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 181,
+     "blocked": 9,
+     "pct": 0.049723756906077346,
+     "vsControl": 0.39291104336564814
+    },
+    {
+     "id": "gptbot",
+     "allowed": 176,
+     "blocked": 20,
+     "pct": 0.11363636363636363,
+     "vsControl": 0.9768779984210846
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 183,
+     "blocked": 13,
+     "pct": 0.07103825136612021,
+     "vsControl": 0.8451536643026004
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 183,
+     "blocked": 6,
+     "pct": 0.03278688524590164,
+     "vsControl": 0.42041197021673493
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 126,
+     "blocked": 12,
+     "pct": 0.09523809523809523,
+     "vsControl": 0.8158338232412305
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 125,
+     "blocked": 8,
+     "pct": 0.064,
+     "vsControl": 0.45493077450308433
+    },
+    {
+     "id": "bytespider",
+     "allowed": 54,
+     "blocked": 7,
+     "pct": 0.12962962962962962,
+     "vsControl": 0.4586311457656486
+    },
+    {
+     "id": "applebot",
+     "allowed": 54,
+     "blocked": 3,
+     "pct": 0.05555555555555555,
+     "vsControl": 0.6619496855345912
+    }
+   ],
+   "pct": 0.07208872458410351,
+   "spread": {
+    "topId": "bytespider",
+    "topPct": 0.12962962962962962,
+    "bottomId": "perplexitybot",
+    "bottomPct": 0.03278688524590164,
+    "ratio": 3.9537037037037033
+   }
+  },
+  {
+   "id": "Alibaba",
+   "n": 98,
+   "allowedPairs": 575,
+   "blockedPairs": 39,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 98,
+     "blocked": 4,
+     "pct": 0.04081632653061224,
+     "vsControl": 0.3225256183636386
+    },
+    {
+     "id": "gptbot",
+     "allowed": 97,
+     "blocked": 7,
+     "pct": 0.07216494845360824,
+     "vsControl": 0.6203678835333898
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 98,
+     "blocked": 4,
+     "pct": 0.04081632653061224,
+     "vsControl": 0.4855984947170357
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 98,
+     "blocked": 4,
+     "pct": 0.04081632653061224,
+     "vsControl": 0.5233700037392005
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 70,
+     "blocked": 4,
+     "pct": 0.05714285714285714,
+     "vsControl": 0.4895002939447384
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 70,
+     "blocked": 5,
+     "pct": 0.07142857142857142,
+     "vsControl": 0.5077352394007637
+    },
+    {
+     "id": "bytespider",
+     "allowed": 22,
+     "blocked": 10,
+     "pct": null,
+     "vsControl": null
+    },
+    {
+     "id": "applebot",
+     "allowed": 22,
+     "blocked": 1,
+     "pct": null,
+     "vsControl": null
+    }
+   ],
+   "pct": 0.06782608695652174,
+   "spread": {
+    "topId": "gptbot",
+    "topPct": 0.07216494845360824,
+    "bottomId": "perplexitybot",
+    "bottomPct": 0.04081632653061224,
+    "ratio": 1.768041237113402
+   }
+  },
+  {
+   "id": "Vercel",
+   "n": 696,
+   "allowedPairs": 4386,
+   "blockedPairs": 242,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 684,
+     "blocked": 39,
+     "pct": 0.05701754385964912,
+     "vsControl": 0.4505456554772759
+    },
+    {
+     "id": "gptbot",
+     "allowed": 677,
+     "blocked": 38,
+     "pct": 0.056129985228951254,
+     "vsControl": 0.48252289907239393
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 693,
+     "blocked": 31,
+     "pct": 0.044733044733044736,
+     "vsControl": 0.5321963300686705
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 691,
+     "blocked": 35,
+     "pct": 0.05065123010130246,
+     "vsControl": 0.6494786949440875
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 542,
+     "blocked": 30,
+     "pct": 0.055350553505535055,
+     "vsControl": 0.4741469636918591
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 543,
+     "blocked": 32,
+     "pct": 0.058931860036832415,
+     "vsControl": 0.4189049488978677
+    },
+    {
+     "id": "bytespider",
+     "allowed": 272,
+     "blocked": 23,
+     "pct": 0.08455882352941177,
+     "vsControl": 0.2991701066391469
+    },
+    {
+     "id": "applebot",
+     "allowed": 284,
+     "blocked": 14,
+     "pct": 0.04929577464788732,
+     "vsControl": 0.5873638054743555
+    }
+   ],
+   "pct": 0.055175558595531235,
+   "spread": {
+    "topId": "bytespider",
+    "topPct": 0.08455882352941177,
+    "bottomId": "oai-searchbot",
+    "bottomPct": 0.044733044733044736,
+    "ratio": 1.890298861480076
+   }
+  },
+  {
+   "id": "Imperva",
+   "n": 178,
+   "allowedPairs": 1029,
+   "blockedPairs": 55,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 172,
+     "blocked": 11,
+     "pct": 0.06395348837209303,
+     "vsControl": 0.5053526404011663
+    },
+    {
+     "id": "gptbot",
+     "allowed": 168,
+     "blocked": 5,
+     "pct": 0.02976190476190476,
+     "vsControl": 0.25584899958647456
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 174,
+     "blocked": 5,
+     "pct": 0.028735632183908046,
+     "vsControl": 0.34187250346457976
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 174,
+     "blocked": 5,
+     "pct": 0.028735632183908046,
+     "vsControl": 0.36846451412673603
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 129,
+     "blocked": 6,
+     "pct": 0.046511627906976744,
+     "vsControl": 0.39843047181548474
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 129,
+     "blocked": 7,
+     "pct": 0.05426356589147287,
+     "vsControl": 0.38572134466104535
+    },
+    {
+     "id": "bytespider",
+     "allowed": 41,
+     "blocked": 12,
+     "pct": null,
+     "vsControl": null
+    },
+    {
+     "id": "applebot",
+     "allowed": 42,
+     "blocked": 4,
+     "pct": null,
+     "vsControl": null
+    }
+   ],
+   "pct": 0.05344995140913508,
+   "spread": {
+    "topId": "claudebot",
+    "topPct": 0.06395348837209303,
+    "bottomId": "perplexitybot",
+    "bottomPct": 0.028735632183908046,
+    "ratio": 2.2255813953488373
+   }
+  },
+  {
+   "id": "Netlify",
+   "n": 210,
+   "allowedPairs": 1336,
+   "blockedPairs": 33,
+   "perCrawler": [
+    {
+     "id": "claudebot",
+     "allowed": 207,
+     "blocked": 5,
+     "pct": 0.024154589371980676,
+     "vsControl": 0.19086660990118712
+    },
+    {
+     "id": "gptbot",
+     "allowed": 205,
+     "blocked": 5,
+     "pct": 0.024390243902439025,
+     "vsControl": 0.20967137527086696
+    },
+    {
+     "id": "oai-searchbot",
+     "allowed": 209,
+     "blocked": 5,
+     "pct": 0.023923444976076555,
+     "vsControl": 0.28462112728630085
+    },
+    {
+     "id": "perplexitybot",
+     "allowed": 210,
+     "blocked": 6,
+     "pct": 0.02857142857142857,
+     "vsControl": 0.36635900261744037
+    },
+    {
+     "id": "meta-externalagent",
+     "allowed": 175,
+     "blocked": 2,
+     "pct": 0.011428571428571429,
+     "vsControl": 0.09790005878894767
+    },
+    {
+     "id": "amazonbot",
+     "allowed": 174,
+     "blocked": 2,
+     "pct": 0.011494252873563218,
+     "vsControl": 0.08170452128288153
+    },
+    {
+     "id": "bytespider",
+     "allowed": 77,
+     "blocked": 6,
+     "pct": 0.07792207792207792,
+     "vsControl": 0.2756892230576441
+    },
+    {
+     "id": "applebot",
+     "allowed": 79,
+     "blocked": 2,
+     "pct": 0.02531645569620253,
+     "vsControl": 0.30164795796513016
+    }
+   ],
+   "pct": 0.02470059880239521,
+   "spread": {
+    "topId": "bytespider",
+    "topPct": 0.07792207792207792,
+    "bottomId": "meta-externalagent",
+    "bottomPct": 0.011428571428571429,
+    "ratio": 6.818181818181818
+   }
+  }
+ ],
+ "edgeMeasured": 54009,
+ "series": [
+  {
+   "day": "2026-09-21",
+   "n": 19879,
+   "meanDelta": -2.79,
+   "opened": 445,
+   "closed": 7981
+  },
+  {
+   "day": "2026-09-22",
+   "n": 20217,
+   "meanDelta": -0.32,
+   "opened": 788,
+   "closed": 1663
+  },
+  {
+   "day": "2026-09-23",
+   "n": 19724,
+   "meanDelta": 0.22,
+   "opened": 1086,
+   "closed": 778
+  },
+  {
+   "day": "2026-09-24",
+   "n": 3923,
+   "meanDelta": 1.03,
+   "opened": 642,
+   "closed": 91
+  },
+  {
+   "day": "2026-09-25",
+   "n": 3175,
+   "meanDelta": -1.47,
+   "opened": 50,
+   "closed": 635
+  },
+  {
+   "day": "2026-09-26",
+   "n": 3580,
+   "meanDelta": 1.18,
+   "opened": 640,
+   "closed": 96
+  },
+  {
+   "day": "2026-09-27",
+   "n": 952,
+   "meanDelta": 0.12,
+   "opened": 10,
+   "closed": 10
+  },
+  {
+   "day": "2026-09-28",
+   "n": 1094,
+   "meanDelta": 0.14,
+   "opened": 33,
+   "closed": 34
+  },
+  {
+   "day": "2026-09-29",
+   "n": 549,
+   "meanDelta": 0.02,
+   "opened": 11,
+   "closed": 13
+  },
+  {
+   "day": "2026-09-30",
+   "n": 89,
+   "meanDelta": 0.37,
+   "opened": 7,
+   "closed": 3
+  },
+  {
+   "day": "2026-10-01",
+   "n": 621,
+   "meanDelta": 0.15,
+   "opened": 26,
+   "closed": 15
+  },
+  {
+   "day": "2026-10-02",
+   "n": 225,
+   "meanDelta": -0.07,
+   "opened": 5,
+   "closed": 3
+  },
+  {
+   "day": "2026-10-03",
+   "n": 70,
+   "meanDelta": -0.26,
+   "opened": 1,
+   "closed": 5
+  },
+  {
+   "day": "2026-10-04",
+   "n": 3770,
+   "meanDelta": -0.67,
+   "opened": 184,
+   "closed": 513
+  },
+  {
+   "day": "2026-10-05",
+   "n": 3545,
+   "meanDelta": -0.57,
+   "opened": 91,
+   "closed": 358
+  },
+  {
+   "day": "2026-10-06",
+   "n": 2808,
+   "meanDelta": -0.02,
+   "opened": 51,
+   "closed": 103
+  },
+  {
+   "day": "2026-10-07",
+   "n": 1642,
+   "meanDelta": 0.17,
+   "opened": 48,
+   "closed": 27
+  },
+  {
+   "day": "2026-10-08",
+   "n": 98,
+   "meanDelta": -0.11,
+   "opened": 5,
+   "closed": 10
+  },
+  {
+   "day": "2026-10-09",
+   "n": 293,
+   "meanDelta": 0.15,
+   "opened": 14,
+   "closed": 6
+  },
+  {
+   "day": "2026-10-10",
+   "n": 183,
+   "meanDelta": 0.16,
+   "opened": 9,
+   "closed": 5
+  },
+  {
+   "day": "2026-10-11",
+   "n": 44,
+   "meanDelta": -0.23,
+   "opened": 1,
+   "closed": 3
+  },
+  {
+   "day": "2026-10-12",
+   "n": 50,
+   "meanDelta": -0.02,
+   "opened": 0,
+   "closed": 1
+  },
+  {
+   "day": "2026-10-13",
+   "n": 106,
+   "meanDelta": 0.14,
+   "opened": 5,
+   "closed": 2
+  },
+  {
+   "day": "2026-10-14",
+   "n": 275,
+   "meanDelta": -0.5,
+   "opened": 8,
+   "closed": 18
+  },
+  {
+   "day": "2026-10-15",
+   "n": 94,
+   "meanDelta": 0.14,
+   "opened": 5,
+   "closed": 2
+  },
+  {
+   "day": "2026-10-16",
+   "n": 179,
+   "meanDelta": 0.11,
+   "opened": 6,
+   "closed": 1
+  },
+  {
+   "day": "2026-10-17",
+   "n": 150,
+   "meanDelta": 0.01,
+   "opened": 5,
+   "closed": 3
+  },
+  {
+   "day": "2026-10-18",
+   "n": 179,
+   "meanDelta": -0.18,
+   "opened": 5,
+   "closed": 7
+  },
+  {
+   "day": "2026-10-19",
+   "n": 125,
+   "meanDelta": 0.33,
+   "opened": 3,
+   "closed": 0
+  },
+  {
+   "day": "2026-10-20",
+   "n": 132,
+   "meanDelta": -0.3,
+   "opened": 0,
+   "closed": 2
+  },
+  {
+   "day": "2026-10-21",
+   "n": 123,
+   "meanDelta": 0.25,
+   "opened": 4,
+   "closed": 5
+  },
+  {
+   "day": "2026-10-22",
+   "n": 101,
+   "meanDelta": -0.11,
+   "opened": 0,
+   "closed": 2
+  },
+  {
+   "day": "2026-10-23",
+   "n": 155,
+   "meanDelta": 0.03,
+   "opened": 6,
+   "closed": 1
+  },
+  {
+   "day": "2026-10-24",
+   "n": 158,
+   "meanDelta": 0.05,
+   "opened": 4,
+   "closed": 4
+  },
+  {
+   "day": "2026-10-25",
+   "n": 203,
+   "meanDelta": -0.07,
+   "opened": 8,
+   "closed": 7
+  },
+  {
+   "day": "2026-10-26",
+   "n": 129,
+   "meanDelta": 0.33,
+   "opened": 2,
+   "closed": 0
+  },
+  {
+   "day": "2026-10-27",
+   "n": 100,
+   "meanDelta": 0.02,
+   "opened": 3,
+   "closed": 2
+  },
+  {
+   "day": "2026-10-28",
+   "n": 390,
+   "meanDelta": -0.06,
+   "opened": 18,
+   "closed": 32
+  },
+  {
+   "day": "2026-10-29",
+   "n": 252,
+   "meanDelta": -0.17,
+   "opened": 4,
+   "closed": 6
+  },
+  {
+   "day": "2026-10-30",
+   "n": 537,
+   "meanDelta": 0,
+   "opened": 15,
+   "closed": 19
+  },
+  {
+   "day": "2026-10-31",
+   "n": 454,
+   "meanDelta": -0.04,
+   "opened": 23,
+   "closed": 14
+  },
+  {
+   "day": "2026-11-01",
+   "n": 84,
+   "meanDelta": 0.02,
+   "opened": 1,
+   "closed": 1
+  },
+  {
+   "day": "2026-11-02",
+   "n": 76,
+   "meanDelta": 0.17,
+   "opened": 4,
+   "closed": 2
+  },
+  {
+   "day": "2026-11-03",
+   "n": 198,
+   "meanDelta": -0.54,
+   "opened": 5,
+   "closed": 9
+  },
+  {
+   "day": "2026-11-04",
+   "n": 348,
+   "meanDelta": 0.28,
+   "opened": 12,
+   "closed": 16
+  },
+  {
+   "day": "2026-11-05",
+   "n": 445,
+   "meanDelta": 0.04,
+   "opened": 17,
+   "closed": 10
+  },
+  {
+   "day": "2026-11-06",
+   "n": 107,
+   "meanDelta": -0.07,
+   "opened": 1,
+   "closed": 5
+  },
+  {
+   "day": "2026-11-07",
+   "n": 90,
+   "meanDelta": 1.07,
+   "opened": 6,
+   "closed": 2
+  },
+  {
+   "day": "2026-11-08",
+   "n": 329,
+   "meanDelta": 0.02,
+   "opened": 6,
+   "closed": 10
+  },
+  {
+   "day": "2026-11-09",
+   "n": 382,
+   "meanDelta": 0.04,
+   "opened": 10,
+   "closed": 7
+  },
+  {
+   "day": "2026-11-10",
+   "n": 608,
+   "meanDelta": 0.11,
+   "opened": 19,
+   "closed": 24
+  },
+  {
+   "day": "2026-11-11",
+   "n": 1237,
+   "meanDelta": -0.05,
+   "opened": 111,
+   "closed": 124
+  },
+  {
+   "day": "2026-11-12",
+   "n": 845,
+   "meanDelta": 0.05,
+   "opened": 42,
+   "closed": 27
+  },
+  {
+   "day": "2026-11-13",
+   "n": 4128,
+   "meanDelta": 1.1,
+   "opened": 951,
+   "closed": 318
+  },
+  {
+   "day": "2026-11-14",
+   "n": 3999,
+   "meanDelta": 0.03,
+   "opened": 69,
+   "closed": 88
+  },
+  {
+   "day": "2026-11-15",
+   "n": 4107,
+   "meanDelta": -0.02,
+   "opened": 71,
+   "closed": 76
+  },
+  {
+   "day": "2026-11-16",
+   "n": 4045,
+   "meanDelta": -0.02,
+   "opened": 70,
+   "closed": 67
+  },
+  {
+   "day": "2026-11-17",
+   "n": 942,
+   "meanDelta": 0.02,
+   "opened": 40,
+   "closed": 36
+  },
+  {
+   "day": "2026-11-18",
+   "n": 396,
+   "meanDelta": 0.08,
+   "opened": 12,
+   "closed": 12
+  },
+  {
+   "day": "2026-11-19",
+   "n": 3925,
+   "meanDelta": 0.06,
+   "opened": 111,
+   "closed": 132
+  },
+  {
+   "day": "2026-11-20",
+   "n": 3280,
+   "meanDelta": -0.11,
+   "opened": 44,
+   "closed": 72
+  },
+  {
+   "day": "2026-11-21",
+   "n": 3895,
+   "meanDelta": 0.07,
+   "opened": 109,
+   "closed": 70
+  },
+  {
+   "day": "2026-11-22",
+   "n": 1879,
+   "meanDelta": -0.01,
+   "opened": 29,
+   "closed": 47
+  },
+  {
+   "day": "2026-11-23",
+   "n": 3892,
+   "meanDelta": 0.03,
+   "opened": 77,
+   "closed": 82
+  },
+  {
+   "day": "2026-11-24",
+   "n": 69,
+   "meanDelta": -0.01,
+   "opened": 2,
+   "closed": 3
+  },
+  {
+   "day": "2026-11-25",
+   "n": 102,
+   "meanDelta": -0.74,
+   "opened": 4,
+   "closed": 7
+  },
+  {
+   "day": "2026-11-26",
+   "n": 45,
+   "meanDelta": 0.96,
+   "opened": 2,
+   "closed": 3
+  },
+  {
+   "day": "2026-11-27",
+   "n": 1031,
+   "meanDelta": 0.15,
+   "opened": 57,
+   "closed": 64
+  },
+  {
+   "day": "2026-11-28",
+   "n": 200,
+   "meanDelta": 0.17,
+   "opened": 7,
+   "closed": 3
+  },
+  {
+   "day": "2026-11-29",
+   "n": 884,
+   "meanDelta": -0.16,
+   "opened": 26,
+   "closed": 33
+  },
+  {
+   "day": "2026-11-30",
+   "n": 1073,
+   "meanDelta": -0.24,
+   "opened": 50,
+   "closed": 47
+  },
+  {
+   "day": "2026-12-01",
+   "n": 802,
+   "meanDelta": -0.18,
+   "opened": 31,
+   "closed": 47
+  },
+  {
+   "day": "2026-12-02",
+   "n": 3896,
+   "meanDelta": 0.26,
+   "opened": 208,
+   "closed": 177
+  },
+  {
+   "day": "2026-12-03",
+   "n": 1949,
+   "meanDelta": -0.07,
+   "opened": 31,
+   "closed": 44
+  },
+  {
+   "day": "2026-12-04",
+   "n": 366,
+   "meanDelta": 0.42,
+   "opened": 21,
+   "closed": 13
+  },
+  {
+   "day": "2026-12-05",
+   "n": 122,
+   "meanDelta": 0.4,
+   "opened": 7,
+   "closed": 4
+  },
+  {
+   "day": "2026-12-06",
+   "n": 548,
+   "meanDelta": 0.2,
+   "opened": 22,
+   "closed": 19
+  },
+  {
+   "day": "2026-12-07",
+   "n": 176,
+   "meanDelta": -0.12,
+   "opened": 9,
+   "closed": 8
+  },
+  {
+   "day": "2026-12-08",
+   "n": 186,
+   "meanDelta": 0.25,
+   "opened": 3,
+   "closed": 6
+  },
+  {
+   "day": "2026-12-09",
+   "n": 12375,
+   "meanDelta": 4.55,
+   "opened": 8575,
+   "closed": 746
+  },
+  {
+   "day": "2026-12-10",
+   "n": 8640,
+   "meanDelta": 0.09,
+   "opened": 1092,
+   "closed": 941
+  },
+  {
+   "day": "2026-12-11",
+   "n": 264,
+   "meanDelta": -0.09,
+   "opened": 8,
+   "closed": 14
+  },
+  {
+   "day": "2026-12-12",
+   "n": 8201,
+   "meanDelta": 0.01,
+   "opened": 82,
+   "closed": 55
+  },
+  {
+   "day": "2026-12-13",
+   "n": 1462,
+   "meanDelta": -0.08,
+   "opened": 43,
+   "closed": 46
+  },
+  {
+   "day": "2026-12-14",
+   "n": 3896,
+   "meanDelta": 0.11,
+   "opened": 151,
+   "closed": 113
+  },
+  {
+   "day": "2026-12-15",
+   "n": 1356,
+   "meanDelta": 0.03,
+   "opened": 87,
+   "closed": 80
+  },
+  {
+   "day": "2026-12-16",
+   "n": 401,
+   "meanDelta": -0.11,
+   "opened": 27,
+   "closed": 29
+  }
+ ]
+}
