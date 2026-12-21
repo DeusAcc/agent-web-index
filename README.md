@@ -1,6 +1,6 @@
 # Agent Web Index — how much of the web can AI assistants actually read?
 
-**54,162 domains measured live. 27% of them cannot be read by at least one of
+**54,160 domains measured live. 27% of them cannot be read by at least one of
 ChatGPT, Claude, Perplexity or Gemini.** Updated daily. Live index: <https://shop.lumnika.com/ai-readiness/>
 
 Every row here is the result of real HTTP requests, not an estimate and not a re-publication of
@@ -15,14 +15,14 @@ this by making the request as that crawler, which is why no robots.txt study rep
 
 | Crawler | Domains measured | Served | robots.txt says no | Server says no anyway |
 |---|---|---|---|---|
-| claudebot | 54,162 | 84% | 2,632 | 7,331 |
-| gptbot | 54,162 | 85% | 3,267 | 6,954 |
-| oai-searchbot | 54,162 | 90% | 811 | 5,000 |
-| perplexitybot | 54,162 | 89% | 1,236 | 5,529 |
-| meta-externalagent | 45,584 | 89% | 1,745 | 4,623 |
-| amazonbot | 45,584 | 85% | 1,828 | 5,799 |
-| bytespider | 30,049 | 84% | 1,356 | 3,968 |
-| applebot | 30,049 | 95% | 111 | 1,557 |
+| claudebot | 54,160 | 84% | 2,632 | 7,328 |
+| gptbot | 54,160 | 85% | 3,267 | 6,950 |
+| oai-searchbot | 54,160 | 90% | 810 | 4,992 |
+| perplexitybot | 54,160 | 89% | 1,235 | 5,524 |
+| meta-externalagent | 45,582 | 89% | 1,745 | 4,620 |
+| amazonbot | 45,582 | 85% | 1,828 | 5,801 |
+| bytespider | 30,047 | 84% | 1,356 | 3,966 |
+| applebot | 30,047 | 95% | 110 | 1,561 |
 
 Broken down by whoever answers in front of the site (read from the response headers of the same
 request: `cf-ray`, `akamai-grn`, `x-amz-cf-id`, `x-fastly-request-id`…). Unit: one domain ×
@@ -31,16 +31,16 @@ contradicts the site's own stated policy, and is almost always an edge default n
 
 | Edge in front of the site | Domains | Requests robots.txt allows | Refused anyway |
 |---|---|---|---|
-| Akamai | 846 | 4,781 | 39% |
-| Google | 835 | 5,339 | 32% |
+| Akamai | 845 | 4,773 | 39% |
+| Google | 838 | 5,363 | 32% |
 | Sucuri | 95 | 655 | 29% |
-| AWS CloudFront | 3,322 | 18,735 | 17% |
-| Azure Front Door | 332 | 1,778 | 13% |
-| no known edge | 13,573 | 82,202 | 12% |
+| AWS CloudFront | 3,324 | 18,759 | 17% |
+| Azure Front Door | 331 | 1,770 | 12% |
+| no known edge | 13,570 | 82,179 | 12% |
 | DDoS-Guard | 332 | 1,965 | 10% |
-| Cloudflare | 30,898 | 217,446 | 10% |
+| Cloudflare | 30,897 | 217,432 | 10% |
 | Fastly | 1,639 | 9,044 | 10% |
-| Qrator | 187 | 1,106 | 9% |
+| BunnyCDN | 133 | 801 | 8% |
 
 `no known edge` is an upper bound, not a vendor: response headers are not kept, so a domain read before a signature was
 added to the table stays in that bucket until it is re-requested (a 250-domain sample on 19 Sep 2026: 14% already carry a
@@ -62,15 +62,15 @@ signature the current table recognises). A weekly pass re-reads them, so the nam
 - `Google-Extended` and `Applebot-Extended` never make requests — they are robots.txt opt-out
   tokens — so for those only robots.txt is reported and no "served" verdict exists.
 - Domains that answer with HTTP 429 are excluded from that pass rather than counted as blocking.
-- 16,668 measured hosts are infrastructure (CDNs, telemetry, resolvers) rather than
-  sites and are counted apart; 23,834 failed to answer and are excluded from every
+- 16,677 measured hosts are infrastructure (CDNs, telemetry, resolvers) rather than
+  sites and are counted apart; 23,827 failed to answer and are excluded from every
   percentage.
 - Blocking AI crawlers is a legitimate choice, not a failure. This dataset records what is true,
   not what should be.
 
 ## Citing
 
-> Agent Web Index, 2026-12-20. 54,162 domains. <https://shop.lumnika.com/ai-readiness/>
+> Agent Web Index, 2026-12-21. 54,160 domains. <https://shop.lumnika.com/ai-readiness/>
 
 Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — use it, say where it came from.
 
